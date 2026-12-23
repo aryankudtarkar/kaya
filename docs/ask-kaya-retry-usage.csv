@@ -1,0 +1,44 @@
+Test,Turn IDs,Model,HTTP,Error code,Input,Output,Total
+legacy book,,openai/gpt-oss-120b,400,tool_use_failed,,,
+legacy book,,qwen/qwen3.8-27b,429,rate_limit_exceeded,,,
+retest how,,openai/gpt-oss-120b,200,,498,50,548
+retest collections,,qwen/qwen3.8-27b,200,,720,25,745
+intent,85,openai/gpt-oss-120b,200,,529,64,593
+intent,115,openai/gpt-oss-120b,200,,494,51,545
+intent,136,qwen/qwen3.8-27b,200,,559,25,584
+intent,139,qwen/qwen3.8-27b,429,rate_limit_exceeded,,,
+intent,139,openai/gpt-oss-120b,200,,383,64,447
+intent,167,openai/gpt-oss-120b,200,,517,55,572
+intent,204,qwen/qwen3.8-27b,200,,568,25,593
+intent,211,openai/gpt-oss-120b,200,,528,56,584
+intent,240,qwen/qwen3.8-27b,200,,716,25,741
+intent,241,openai/gpt-oss-120b,200,,489,55,544
+intent,256,qwen/qwen3.8-27b,200,,562,38,600
+intent,259,openai/gpt-oss-120b,200,,383,97,480
+intent,267,qwen/qwen3.8-27b,200,,561,25,586
+intent,268,openai/gpt-oss-120b,200,,385,99,484
+intent,284,qwen/qwen3.8-27b,200,,743,25,768
+intent,286,openai/gpt-oss-120b,200,,522,69,591
+intent,288,qwen/qwen3.8-27b,200,,746,25,771
+intent,295,openai/gpt-oss-120b,200,,518,64,582
+intent,297,qwen/qwen3.8-27b,200,,740,25,765
+intent,303,openai/gpt-oss-120b,200,,519,53,572
+intent,311,qwen/qwen3.8-27b,200,,712,38,750
+follow-up group,39 45 47 48 49 50 57 66 67 69 71 126 127 128 130 131 132 136 143 182 184 185,openai/gpt-oss-120b,200,,303,300,603
+follow-up group,188 190 191 192 193 197 199 200 201 202 203 204 205 255 256 259 261 267 268 269 326,qwen/qwen3.8-27b,200,,219,118,337
+follow-up group,107 108 109 110 111 112 113 114 115 116 117 118 119 120 122 170 173 174 181 239 240 241,openai/gpt-oss-120b,200,,300,324,624
+follow-up group,242 243 245 247 248 249 250 251 252 308 311 313 314 315 320 321 323,qwen/qwen3.8-27b,200,,200,93,293
+follow-up group,75 76 77 80 85 86 88 148 152 154 208 209 211 212 213 217 218 276 278 284 285 286,openai/gpt-oss-120b,200,,310,360,670
+follow-up group,287 288 289 290,qwen/qwen3.8-27b,200,,95,26,121
+follow-up group,90 92 93 97 98 99 101 105 161 223 224 225 226 233 291 292 293 295 296 297 300 301,openai/gpt-oss-120b,200,,310,131,441
+follow-up group,303 306 324,qwen/qwen3.8-27b,200,,85,21,106
+grouped classification,76 278 285,qwen/qwen3.8-27b,200,,84,19,103
+grouped classification,90 102 159 224 233 296 298 301,qwen/qwen3.8-27b,200,,106,44,150
+intent,314,openai/gpt-oss-120b,200,,484,38,522
+intent,321,qwen/qwen3.8-27b,200,,713,38,751
+intent,45,openai/gpt-oss-120b,200,,395,53,448
+intent,114,qwen/qwen3.8-27b,200,,722,25,747
+intent,142,openai/gpt-oss-120b,200,,384,53,437
+intent,175,qwen/qwen3.8-27b,200,,712,25,737
+intent,176,openai/gpt-oss-120b,200,,485,39,524
+follow-up group,288,qwen/qwen3.8-27b,200,,74,4,78

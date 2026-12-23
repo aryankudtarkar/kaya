@@ -1,0 +1,579 @@
+/* Content is present in full from the first frame. Only visual presentation moves. */
+:root {
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --feedback: 140ms;
+  --enter: 230ms;
+}
+.drillResult {
+  scroll-margin-top: calc(var(--top) + 18px);
+}
+@media (max-width: 1000px) {
+  .shell main .turn,
+  .shell #inspect,
+  .drillResult {
+    scroll-margin-top: 6px;
+  }
+}
+.drawer,
+.pickerOptions,
+.filterBody {
+  overscroll-behavior: contain;
+}
+.thinking,
+.thinking span {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.thinking {
+  color: var(--muted);
+  font-size: 13px;
+}
+.thinking i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--action);
+}
+[data-leaving] {
+  pointer-events: none;
+}
+
+@keyframes kaya-enter {
+  from {
+    opacity: 0;
+    translate: 0 var(--rise, 7px);
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes kaya-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes kaya-drawer {
+  from {
+    translate: 32px 0;
+    opacity: 0.25;
+  }
+}
+@keyframes kaya-rail {
+  from {
+    translate: -12px 0;
+    opacity: 0;
+  }
+}
+@keyframes kaya-picker {
+  from {
+    opacity: 0;
+    scale: 0.985;
+  }
+}
+@keyframes kaya-dot {
+  0%,
+  60%,
+  100% {
+    opacity: 0.4;
+    translate: 0 0;
+  }
+  30% {
+    opacity: 1;
+    translate: 0 -3px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shell button:not(:disabled),
+  .login button,
+  .pickerOptions [role="option"] {
+    transition:
+      background-color var(--feedback) ease-out,
+      color var(--feedback) ease-out,
+      border-color var(--feedback),
+      scale var(--feedback) var(--ease-out),
+      box-shadow var(--feedback);
+  }
+  .shell
+    :is(
+      .btn,
+      .primary,
+      .bell,
+      .quickAsk,
+      .picker,
+      .suggestions button,
+      .phoneTabs button,
+      .primaryTabs button
+    ):enabled:active,
+  .login button:enabled:active {
+    scale: 0.985;
+    transition-duration: 65ms;
+  }
+  .shell :is(.search, .composer),
+  .login input,
+  .editform input,
+  .editform textarea {
+    transition:
+      border-color var(--feedback),
+      box-shadow var(--feedback);
+  }
+  .picker svg,
+  .profile > svg {
+    transition: rotate 180ms var(--ease-out);
+  }
+  :is(.picker, .profile)[aria-expanded="true"] > svg {
+    rotate: 180deg;
+  }
+  .pickerPanel {
+    animation: kaya-picker 145ms var(--ease-out);
+  }
+  .shell .shade,
+  .filterSheet[open]::backdrop {
+    animation: kaya-fade 165ms ease-out;
+  }
+  .shell .drawer {
+    animation: kaya-drawer 245ms var(--settle);
+  }
+  .shell .rail.active {
+    animation: kaya-rail 210ms var(--settle);
+  }
+  .filterSheet[open] {
+    --rise: 26px;
+    animation: kaya-enter 235ms var(--settle);
+  }
+  .shell .toast,
+  .drawer .intro,
+  .shell .editform,
+  .shell .drillResult,
+  .shell .receiptList,
+  .shell .finding,
+  .shell .empty,
+  .login,
+  .artcopy,
+  .shell details[open] > :nth-child(2) {
+    animation: kaya-enter var(--enter) var(--ease-out) backwards;
+  }
+  .suggestions button,
+  .signin .login form > label,
+  .shell .welcome + .composer {
+    animation: kaya-enter 250ms var(--settle) 45ms backwards;
+  }
+  .suggestions button:nth-child(2),
+  .signin .login form > label:nth-child(2) {
+    animation-delay: 80ms;
+  }
+  .suggestions button:nth-child(3) {
+    animation-delay: 115ms;
+  }
+  .shell .welcome + .composer {
+    --rise: 5px;
+    animation-delay: 120ms;
+  }
+  .freshTurn > .question,
+  .pendingTurn > .question,
+  .thinking {
+    animation: kaya-enter 185ms var(--ease-out) backwards;
+  }
+  .freshTurn > .speaker {
+    animation: kaya-enter 180ms var(--ease-out) 45ms backwards;
+  }
+  .freshTurn > p,
+  .freshTurn > .answerBlock,
+  .freshTurn > .evidence,
+  .freshTurn > .draftCard,
+  .freshTurn > .pills,
+  .freshTurn > details {
+    --rise: 5px;
+    animation: kaya-enter 80ms var(--ease-out) 85ms backwards;
+  }
+  .freshTurn > .pills {
+    animation-delay: 120ms;
+  }
+  .thinking i {
+    animation: kaya-dot 1050ms ease-in-out infinite;
+  }
+  .thinking i:nth-child(2) {
+    animation-delay: 115ms;
+  }
+  .thinking i:nth-child(3) {
+    animation-delay: 230ms;
+  }
+  /* Restrict list motion to a few rows. Loading more never animates the whole queue. */
+  .casegrid tbody tr:nth-child(-n + 6),
+  .ledgerCard:nth-child(-n + 5),
+  .queue > .eventline:nth-child(-n + 5) {
+    animation: kaya-fade 170ms ease-out backwards;
+  }
+  .casegrid tbody tr:nth-child(2),
+  .ledgerCard:nth-child(2),
+  .queue > .eventline:nth-child(2) {
+    animation-delay: 20ms;
+  }
+  .casegrid tbody tr:nth-child(3),
+  .ledgerCard:nth-child(3),
+  .queue > .eventline:nth-child(3) {
+    animation-delay: 35ms;
+  }
+  .casegrid tbody tr:nth-child(n + 4):nth-child(-n + 6) {
+    animation-delay: 48ms;
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .suggestions button svg:last-child,
+  .eventline > svg:last-child,
+  .textAction > svg:last-child {
+    transition: translate 165ms var(--ease-out);
+  }
+  .suggestions button:hover svg:last-child {
+    translate: 2px -2px;
+  }
+  .eventline:hover > svg:last-child,
+  .textAction:hover > svg.lucide-arrow-right {
+    translate: 2px 0;
+  }
+}
+
+@media (min-width: 1001px) and (prefers-reduced-motion: no-preference) {
+  .shell main {
+    overflow-x: clip;
+  }
+  .shell .rail {
+    transition:
+      border-radius 180ms var(--ease-out),
+      width 210ms var(--ease-out);
+    white-space: nowrap;
+  }
+  .shell:not(.compactRail) .rail button span {
+    animation: kaya-fade 155ms ease-out 60ms backwards;
+  }
+}
+
+/* Corbel-inspired choreography. All labels and exact values stay in the DOM. */
+@property --cut-left {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --cut-right {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+:root {
+  --expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+.tabInk {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  background: var(--action);
+  clip-path: inset(4px var(--cut-right) 4px var(--cut-left) round 999px);
+  opacity: 0;
+}
+.primaryTabs .tabInk > span {
+  color: white;
+}
+.wordMask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.11em;
+  margin-bottom: -0.11em;
+}
+.wordMask > span {
+  display: inline-block;
+}
+.bucketRing {
+  position: relative;
+}
+.bucketRing svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.bucketRing > div {
+  position: relative;
+}
+.coverageDial strong[data-readout] {
+  position: relative;
+  color: transparent;
+}
+.coverageDial strong[data-readout]::after {
+  content: attr(data-readout);
+  position: absolute;
+  inset: 0;
+  color: var(--ink);
+  text-align: center;
+}
+.rollCount {
+  position: relative;
+  font-variant-numeric: tabular-nums;
+}
+.rollCount i {
+  font-style: normal;
+}
+.rollCount > i {
+  display: none;
+}
+.chartCursor,
+.chartTip {
+  position: absolute;
+  pointer-events: none;
+}
+.chartCursor {
+  height: 100%;
+  left: 0;
+  top: 0;
+  display: flex;
+  justify-content: center;
+}
+.chartCursor i {
+  position: absolute;
+  width: 62%;
+  max-width: 53px;
+  min-width: 0;
+  border-radius: 6px 6px 2px 2px;
+  background: var(--action);
+  overflow: hidden;
+}
+.chartCursor i[data-negative="true"] {
+  background: #aa6847;
+}
+.chartCursor i::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 0 3px #ffffff38;
+}
+.chartCursor i[data-negative="true"]::after {
+  top: auto;
+  bottom: 7px;
+}
+.chartTip {
+  opacity: 0;
+  scale: 0.94;
+  background: var(--ink);
+  color: #c3d6ff;
+  font-size: 11px;
+  width: min(140px, 100%);
+  padding: 9px 12px;
+  border-radius: 12px;
+  line-height: 1.5;
+  box-shadow: 0 6px 16px #10295b21;
+  z-index: 1;
+}
+.shell .chartTip b {
+  color: white;
+  display: block;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.chartTip[data-visible="true"] {
+  opacity: 1;
+  scale: 1;
+}
+@keyframes title-lift {
+  from {
+    transform: translateY(112%);
+  }
+}
+@keyframes reel {
+  from {
+    transform: translateY(0);
+  }
+}
+@keyframes kpi-arrive {
+  from {
+    clip-path: inset(0 0 98% 0);
+    translate: 0 0.25em;
+  }
+}
+@keyframes draw-ring {
+  from {
+    stroke-dasharray: 0 1;
+  }
+}
+@keyframes draw-spark {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes build-column {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes grid-line {
+  from {
+    clip-path: inset(0 100% 0 -70px);
+  }
+  to {
+    clip-path: inset(0 0 0 -70px);
+  }
+}
+@keyframes plot-label {
+  from {
+    translate: 0 7px;
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wordMask > span {
+    animation: title-lift 440ms var(--expo) backwards;
+  }
+  .shell .welcome .suggestions button {
+    animation-duration: 380ms;
+    animation-delay: 80ms;
+  }
+  .shell .welcome .suggestions button:nth-child(2) {
+    animation-delay: 110ms;
+  }
+  .shell .welcome .suggestions button:nth-child(3) {
+    animation-delay: 140ms;
+  }
+  .shell .welcome + .composer {
+    animation-duration: 410ms;
+    animation-delay: 165ms;
+  }
+  .cb-well > span > span {
+    transition: transform 270ms var(--expo);
+  }
+  .rollCount {
+    color: transparent;
+  }
+  .rollCount > i {
+    display: flex;
+    position: absolute;
+    inset: 0;
+    color: var(--ink);
+    pointer-events: none;
+  }
+  .rollCount > i > i {
+    height: 1.2em;
+    overflow: hidden;
+  }
+  .rollCount > i > i > i {
+    display: block;
+    line-height: 1.2;
+    height: 1.2em;
+    transform: translateY(calc(-100% * var(--digit)));
+    transition: transform 540ms var(--expo) var(--lag);
+    animation: reel 660ms var(--expo) calc(100ms + var(--lag)) backwards;
+  }
+  .rollCount > i > i > i::before {
+    content: "0\A 1\A 2\A 3\A 4\A 5\A 6\A 7\A 8\A 9";
+    white-space: pre;
+  }
+  .amountReveal {
+    animation: kpi-arrive 620ms var(--expo) 145ms backwards;
+  }
+  .figures > button > small {
+    animation: plot-label 520ms var(--expo) 260ms backwards;
+  }
+  .miniTrend polyline {
+    stroke-dasharray: 1;
+    animation: draw-spark 790ms var(--in-out) 310ms backwards;
+  }
+  .miniTrend polygon {
+    animation: kaya-fade 720ms 650ms backwards;
+  }
+  .bucketRing circle {
+    animation: draw-ring 720ms var(--in-out) backwards;
+  }
+  .columnsChart .scaleLine {
+    animation: grid-line 780ms var(--expo) 190ms backwards;
+  }
+  .columnsChart button em,
+  .chartCursor i {
+    transform-origin: bottom;
+    animation: build-column 590ms var(--expo)
+      calc(100ms + var(--step, 0) * 22ms) backwards;
+  }
+  .columnsChart button em[data-negative="true"],
+  .chartCursor i[data-negative="true"] {
+    transform-origin: top;
+  }
+  .columnsChart button span {
+    animation: plot-label 550ms var(--expo) calc(160ms + var(--step, 0) * 30ms)
+      backwards;
+  }
+  .chartCursor {
+    transition:
+      transform 320ms var(--expo),
+      width 320ms var(--expo);
+  }
+  .chartCursor i {
+    transition:
+      height 320ms var(--expo),
+      bottom 320ms var(--expo);
+  }
+  .chartTip {
+    transition:
+      opacity 155ms,
+      scale 280ms var(--expo),
+      left 320ms var(--expo),
+      top 320ms var(--expo);
+  }
+}
+@media (forced-colors: active) {
+  .rollCount {
+    color: CanvasText;
+  }
+  .rollCount > i {
+    display: none;
+  }
+  .primaryTabs button[aria-current="page"] {
+    outline: 1px solid Highlight;
+  }
+  .tabInk {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-awaiting-entry]
+    :is(
+      .bucketRing circle,
+      .columnsChart .scaleLine,
+      .columnsChart button em,
+      .columnsChart button span,
+      .chartCursor i
+    ) {
+    animation-play-state: paused;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shell summary::after,
+  .sourceDialog summary::after,
+  .answerActions .lucide-chevron-down {
+    transition:
+      transform 160ms var(--ease-out),
+      rotate 160ms var(--ease-out);
+  }
+  .shell
+    :is(summary, .attention, .eventline, .monthRow, .answerActions button) {
+    transition:
+      background-color 125ms,
+      color 125ms;
+  }
+  .shell details[open] > :not(summary),
+  .activityInfo,
+  .secondaryActions {
+    animation: kaya-fade 180ms ease-out;
+  }
+}

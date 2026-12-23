@@ -1,0 +1,55 @@
+run,role,question,model,status,input,output,total,reason,ms
+v2.log,manager,compare both telecallers based on performance,openai/gpt-oss-120b,400,,,,,
+v2.log,manager,compare both telecallers based on performance,qwen/qwen3.8-27b,429,,,,,
+v2live,manager,compare both telecallers based on performance,openai/gpt-oss-120b,400,,,,,
+v2live,manager,compare both telecallers based on performance,qwen/qwen3.8-27b,200,865,75,940,,
+v2live,manager,all three,openai/gpt-oss-120b,400,,,,,
+v2live,manager,all three,qwen/qwen3.8-27b,200,873,75,948,,
+v2live,manager,collections,openai/gpt-oss-120b,400,,,,,
+v2live,manager,collections,qwen/qwen3.8-27b,200,879,75,954,,
+v2live,manager,last month,openai/gpt-oss-120b,200,601,112,713,,
+v2live,manager,collections,openai/gpt-oss-120b,200,608,113,721,,
+v2live,manager,allocate pending cases evenly,openai/gpt-oss-120b,200,618,44,662,,
+v2live,executive,which city has the highest arrears,openai/gpt-oss-120b,200,552,91,643,,
+v2live,executive,and by bucket instead,openai/gpt-oss-120b,200,563,159,722,,
+v2live,field,which visits need attention,openai/gpt-oss-120b,400,,,,,
+v2live,field,which visits need attention,qwen/qwen3.8-27b,200,866,25,891,,
+v2live,field,what about tomorrow,openai/gpt-oss-120b,400,,,,,
+v2live,field,what about tomorrow,qwen/qwen3.8-27b,200,874,25,899,,
+v2live,caller,who should I call first,openai/gpt-oss-120b,400,,,,,
+v2fixed,manager,compare both telecallers based on performance,openai/gpt-oss-120b,200,721,75,796,,
+v2fixed,manager,all three,openai/gpt-oss-120b,200,729,86,815,,
+v2fixed,manager,collections,openai/gpt-oss-120b,200,736,107,843,,
+v2fixed,manager,last month,openai/gpt-oss-120b,200,744,101,845,,
+v2fixed,executive,which city has the highest arrears,openai/gpt-oss-120b,200,682,74,756,,
+v2fixed,field,which visits need attention,openai/gpt-oss-120b,200,724,50,774,,
+v2fixed,caller,who should I call first,openai/gpt-oss-120b,200,722,38,760,,
+v2fixed,caller,show broken promises,openai/gpt-oss-120b,200,730,113,843,,
+v2staff,caller,who should I call first,openai/gpt-oss-120b,200,714,38,752,,
+v2staff,caller,show broken promises,openai/gpt-oss-120b,200,722,47,769,,
+v2staff,field,which visits need attention,openai/gpt-oss-120b,200,716,49,765,,
+hosted,Executive,compare both telecallers based on performance,openai/gpt-oss-120b,200,736,84,820,response,664
+hosted,Executive,all three,openai/gpt-oss-120b,200,761,83,844,response,578
+hosted,Executive,collections,openai/gpt-oss-120b,200,785,87,872,response,545
+hosted,Executive,last month,openai/gpt-oss-120b,200,799,100,899,response,469
+hosted,Executive,collections,openai/gpt-oss-120b,200,812,69,881,response,580
+hosted,Manager,compare both telecallers based on performance,openai/gpt-oss-120b,200,775,84,859,response,598
+hosted,Manager,all three,openai/gpt-oss-120b,200,800,92,892,response,615
+hosted,Manager,collections,openai/gpt-oss-120b,429,,,,token_limit,145
+hosted,Manager,collections,qwen/qwen3.8-27b,200,1150,63,1213,response,950
+hosted,Manager,last month,openai/gpt-oss-120b,200,838,100,938,response,459
+hosted,Manager,collections,openai/gpt-oss-120b,200,851,69,920,response,508
+hosted,Field agent 1,How many cases are open?,openai/gpt-oss-120b,200,789,43,832,response,421
+hosted,Field agent 1,show my collections by city last month,openai/gpt-oss-120b,200,804,75,879,response,393
+hosted,Field agent 1,compare both telecallers based on performance,openai/gpt-oss-120b,429,,,,token_limit,146
+hosted,Field agent 1,compare both telecallers based on performance,qwen/qwen3.8-27b,200,1150,63,1213,response,1036
+hosted,Field agent 2,How many cases are open?,openai/gpt-oss-120b,200,789,43,832,response,335
+hosted,Field agent 2,show my collections by city last month,openai/gpt-oss-120b,200,804,71,875,response,334
+hosted,Field agent 3,How many cases are open?,openai/gpt-oss-120b,200,789,39,828,response,357
+hosted,Field agent 3,show my collections by city last month,openai/gpt-oss-120b,200,804,71,875,response,342
+hosted,Telecaller 1,How many cases are open?,openai/gpt-oss-120b,200,783,47,830,response,549
+hosted,Telecaller 1,show my collections by city last month,openai/gpt-oss-120b,200,798,73,871,response,572
+hosted,Telecaller 1,compare both telecallers based on performance,openai/gpt-oss-120b,200,811,182,993,response,756
+hosted,Telecaller 1,compare both telecallers based on performance,qwen/qwen3.8-27b,200,1145,63,1208,response,516
+hosted,Telecaller 2,How many cases are open?,openai/gpt-oss-120b,200,783,47,830,response,374
+hosted,Telecaller 2,show my collections by city last month,openai/gpt-oss-120b,200,798,73,871,response,531

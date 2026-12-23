@@ -1,0 +1,51 @@
+<svg width="197" height="200" viewBox="0 0 197 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip_lovable)">
+          <mask id="mask0_lovable" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="197" height="200">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M58.8147 0C91.2973 0 117.629 26.4017 117.629 58.9698V81.382H137.203C169.686 81.382 196.018 107.784 196.018 140.351C196.018 172.92 169.686 199.321 137.203 199.321H0V58.9698C0 26.4017 26.3323 0 58.8147 0Z" fill="url(#paint0_lovable)"/>
+          </mask>
+          <g mask="url(#mask0_lovable)">
+            <g filter="url(#filter0_lovable)">
+              <path d="M85.9921 239.078C159.274 239.078 218.681 179.671 218.681 106.389C218.681 33.107 159.274 -26.2998 85.9921 -26.2998C12.7101 -26.2998 -46.6968 33.107 -46.6968 106.389C-46.6968 179.671 12.7101 239.078 85.9921 239.078Z" fill="#4B73FF"/>
+            </g>
+            <g filter="url(#filter1_lovable)">
+              <path d="M100.569 166.264C194.424 166.264 270.508 106.857 270.508 33.5747C270.508 -39.7074 194.424 -99.1143 100.569 -99.1143C6.71462 -99.1143 -69.3696 -39.7074 -69.3696 33.5747C-69.3696 106.857 6.71462 166.264 100.569 166.264Z" fill="#FF66F4"/>
+            </g>
+            <g filter="url(#filter2_lovable)">
+              <path d="M128.29 125.144C201.572 125.144 260.979 72.9721 260.979 8.61456C260.979 -55.743 201.572 -107.915 128.29 -107.915C55.0079 -107.915 -4.39893 -55.743 -4.39893 8.61456C-4.39893 72.9721 55.0079 125.144 128.29 125.144Z" fill="#FF0105"/>
+            </g>
+            <g filter="url(#filter3_lovable)">
+              <path d="M102.932 113.347C147.004 113.347 182.731 77.6197 182.731 33.548C182.731 -10.5238 147.004 -46.251 102.932 -46.251C58.8605 -46.251 23.1333 -10.5238 23.1333 33.548C23.1333 77.6197 58.8605 113.347 102.932 113.347Z" fill="#FE7B02"/>
+            </g>
+          </g>
+        </g>
+        <defs>
+          <filter id="filter0_lovable" x="-106.163" y="-85.7658" width="384.31" height="384.31" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+            <feGaussianBlur stdDeviation="29.733" result="effect1_foregroundBlur_lovable"/>
+          </filter>
+          <filter id="filter1_lovable" x="-128.836" y="-158.58" width="458.81" height="384.31" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+            <feGaussianBlur stdDeviation="29.733" result="effect1_foregroundBlur_lovable"/>
+          </filter>
+          <filter id="filter2_lovable" x="-63.8649" y="-167.381" width="384.31" height="351.992" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+            <feGaussianBlur stdDeviation="29.733" result="effect1_foregroundBlur_lovable"/>
+          </filter>
+          <filter id="filter3_lovable" x="-36.3327" y="-105.717" width="278.53" height="278.53" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+            <feGaussianBlur stdDeviation="29.733" result="effect1_foregroundBlur_lovable"/>
+          </filter>
+          <linearGradient id="paint0_lovable" x1="65.9636" y1="35.0272" x2="125.683" y2="199.246" gradientUnits="userSpaceOnUse">
+            <stop offset="0.025" stop-color="#FF8E63"/>
+            <stop offset="0.56" stop-color="#FF7EB0"/>
+            <stop offset="0.95" stop-color="#4B73FF"/>
+          </linearGradient>
+          <clipPath id="clip_lovable">
+            <rect width="1200" height="204.171" fill="white"/>
+          </clipPath>
+        </defs>
+      </svg>

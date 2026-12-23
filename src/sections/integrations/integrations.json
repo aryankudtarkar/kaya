@@ -1,0 +1,147 @@
+[
+  {
+    "reverse": false,
+    "items": [
+      {
+        "name": "Slack",
+        "href": "https://www.featurebase.app/integrations/slack",
+        "src": "/capture/f0ed0ed28-slack.svg"
+      },
+      {
+        "name": "Linear",
+        "href": "https://www.featurebase.app/integrations/linear",
+        "src": "/capture/558620448-linear.svg"
+      },
+      {
+        "name": "ClickUp",
+        "href": "https://www.featurebase.app/integrations/clickup",
+        "src": "/capture/194d7d9da-clickup.svg"
+      },
+      {
+        "name": "Salesforce",
+        "href": "https://www.featurebase.app/integrations/salesforce",
+        "src": "/capture/a2b31165a-salesforce.svg"
+      },
+      {
+        "name": "Grain",
+        "href": "https://www.featurebase.app/integrations/grain",
+        "src": "/capture/5bff875b6-grain.svg"
+      },
+      {
+        "name": "Granola",
+        "href": "https://www.featurebase.app/integrations/granola",
+        "src": "/capture/26f220374-granola.svg"
+      },
+      {
+        "name": "Cursor",
+        "href": "https://www.featurebase.app/integrations/cursor",
+        "src": "/capture/65f3305a3-cursor.svg"
+      },
+      {
+        "name": "Claude",
+        "href": "https://www.featurebase.app/integrations/claude",
+        "src": "/capture/32abfb24d-claude.svg"
+      },
+      {
+        "name": "Google Workspace",
+        "href": "https://www.featurebase.app/integrations/google-workspace",
+        "src": "/capture/0ce7a97dc-google.svg"
+      }
+    ]
+  },
+  {
+    "reverse": true,
+    "items": [
+      {
+        "name": "Intercom",
+        "href": "https://www.featurebase.app/integrations/intercom",
+        "src": "/capture/981ea1ea6-intercom.svg"
+      },
+      {
+        "name": "Jira",
+        "href": "https://www.featurebase.app/integrations/jira",
+        "src": "/capture/d308eb51c-jira.svg"
+      },
+      {
+        "name": "Azure DevOps",
+        "href": "https://www.featurebase.app/integrations/azure-devops",
+        "src": "/capture/812898eed-azure-devops.svg"
+      },
+      {
+        "name": "Fathom",
+        "href": "https://www.featurebase.app/integrations/fathom",
+        "src": "/capture/983523ae9-fathom.svg"
+      },
+      {
+        "name": "Gong",
+        "href": "https://www.featurebase.app/integrations/gong",
+        "src": "/capture/daafbf3c0-gong.svg"
+      },
+      {
+        "name": "Discord",
+        "href": "https://www.featurebase.app/integrations/discord",
+        "src": "/capture/a827c1258-discord.svg"
+      },
+      {
+        "name": "Segment",
+        "href": "https://www.featurebase.app/integrations/segment",
+        "src": "/capture/162d56ff6-segment.svg"
+      },
+      {
+        "name": "ChatGPT",
+        "href": "https://www.featurebase.app/integrations/chatgpt",
+        "src": "/capture/b4ccdaddc-chatgpt.svg"
+      },
+      {
+        "name": "Microsoft Entra ID",
+        "href": "https://www.featurebase.app/integrations/microsoft-entra-id",
+        "src": "/capture/bd3b98965-microsoft.svg"
+      }
+    ]
+  },
+  {
+    "reverse": false,
+    "items": [
+      {
+        "name": "Zendesk",
+        "href": "https://www.featurebase.app/integrations/zendesk",
+        "src": "/capture/259c46296-zendesk.svg"
+      },
+      {
+        "name": "GitHub",
+        "href": "https://www.featurebase.app/integrations/github",
+        "src": "/capture/39a2419e5-github.svg"
+      },
+      {
+        "name": "HubSpot",
+        "href": "https://www.featurebase.app/integrations/hubspot",
+        "src": "/capture/5237ed41f-hubspot.svg"
+      },
+      {
+        "name": "tl;dv",
+        "href": "https://www.featurebase.app/integrations/tldv",
+        "src": "/capture/f8252c765-tldv.svg"
+      },
+      {
+        "name": "Fireflies",
+        "href": "https://www.featurebase.app/integrations/fireflies",
+        "src": "/capture/64b5bbb6c-fireflies.svg"
+      },
+      {
+        "name": "Zapier",
+        "href": "https://www.featurebase.app/integrations/zapier",
+        "src": "/capture/e28ec50bf-zapier.svg"
+      },
+      {
+        "name": "Featurebase MCP",
+        "href": "https://www.featurebase.app/integrations/mcp",
+        "src": "/capture/b041ac4a0-mcp.svg"
+      },
+      {
+        "name": "VS Code",
+        "href": "https://www.featurebase.app/integrations/vs-code",
+        "src": "/capture/b4989939b-vs-code.svg"
+      }
+    ]
+  }
+]

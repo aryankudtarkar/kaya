@@ -1,0 +1,1309 @@
+.shell .rail,
+.shell.compactRail .rail,
+.shell .rail.active {
+  inset: 0 auto 0 0;
+  transform: none;
+  height: 100dvh;
+  max-height: none;
+  border-radius: 0;
+  padding: 12px;
+  gap: 2px;
+  box-shadow: none;
+  overflow: auto;
+  overflow-x: hidden;
+  background: var(--canvas);
+  border-right: 1px solid var(--border);
+  color: var(--ink);
+  scrollbar-width: thin;
+  scrollbar-color: #cbd7db transparent;
+}
+.shell .rail .railHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 12px 10px;
+}
+.shell .rail strong {
+  font-size: 21px;
+  letter-spacing: -1px;
+  color: var(--action);
+}
+.shell .rail button,
+.shell .rail.active button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  top: auto;
+  left: auto;
+  gap: 11px;
+  padding: 0 11px;
+  height: 38px;
+  min-height: 38px;
+  font-weight: 500;
+  font-size: 14px;
+  border-radius: 9px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  white-space: nowrap;
+  color: #344569;
+}
+.shell .rail .railHead button {
+  width: 38px;
+  justify-content: center;
+  padding: 0;
+}
+.shell .rail button:before,
+.shell .rail button:after {
+  display: none;
+}
+.shell .rail button.selected,
+.shell .rail .chosen {
+  background: var(--tint);
+  color: var(--ink);
+  border-radius: 9px;
+}
+.shell .rail button:where(:not(.selected, .chosen, .createChat)):hover {
+  background: #e9effb;
+  color: var(--action-text);
+}
+.shell .rail button.selected {
+  color: var(--action-text);
+  font-weight: 650;
+}
+.shell .rail button.createChat {
+  background: var(--action);
+  color: white;
+  min-height: 42px;
+}
+.shell .rail button.createChat:hover {
+  background: var(--action-hover);
+}
+.shell .rail button svg.lucide,
+.library label svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+.shell .rail .closeRail {
+  display: none;
+}
+.shell .groupLabel,
+.library > div > small {
+  display: block;
+  margin: 18px 10px 6px;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 600;
+}
+.library {
+  margin-top: 13px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  white-space: normal;
+}
+.library label {
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  gap: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 9px;
+}
+.library label input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  font-size: 13px;
+  background: transparent;
+}
+.library p,
+.library details:not(.trailEvent) {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 10px;
+  overflow-wrap: anywhere;
+}
+.chatRow {
+  display: flex;
+  align-items: center;
+}
+.shell .rail .chatRow button:first-child {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+  font-size: 13px;
+}
+.shell .rail .chatRow .chatMenuTrigger {
+  flex: 0 0 34px;
+  justify-content: center;
+  padding: 0 8px;
+  width: 34px;
+}
+.chatControls {
+  z-index: 1200;
+  width: min(182px, calc(100vw - 20px));
+  max-height: calc(100dvh - 20px);
+  overflow: auto;
+  padding: 5px;
+  background: white;
+  border: 1px solid #dfe6f3;
+  border-radius: 13px;
+  box-shadow:
+    0 12px 36px #10285821,
+    0 2px 6px #1028580a;
+}
+.chatControls button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 0 11px;
+  min-height: 37px;
+  color: #263955;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+.chatControls button svg.lucide {
+  width: 16px;
+  height: 16px;
+}
+.chatControls button:is(:hover, :focus-visible) {
+  background: #eff4ff;
+  color: #154fc5;
+}
+.chatControls button:last-child {
+  color: #ab293b;
+  margin-top: 6px;
+  position: relative;
+}
+.chatControls button:last-child::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 8px;
+  right: 8px;
+  border-top: 1px solid #e5eaf2;
+}
+.chatControls button:last-child:is(:hover, :focus-visible) {
+  background: #fff0f1;
+}
+.shell .chatRow button[aria-expanded="true"] {
+  background: var(--tint);
+  color: var(--action);
+}
+@media (pointer: coarse) {
+  .chatControls button {
+    min-height: 44px;
+  }
+}
+@media (min-width: 1001px) {
+  .shell {
+    --rail: 244px;
+  }
+  .shell.compactRail {
+    --rail: 66px;
+  }
+  .shell .rail,
+  .shell.compactRail .rail {
+    display: flex;
+    width: var(--rail);
+    z-index: 14;
+  }
+  .shell .topLine {
+    margin-left: var(--rail);
+    width: auto;
+    padding-left: 2vw;
+  }
+  .shell .wordmark {
+    display: none;
+  }
+  .shell .rail .workLink:nth-of-type(2),
+  .shell .rail .workLink:nth-of-type(3) {
+    display: none;
+  }
+  .shell.compactRail
+    .rail
+    :is(strong, .library, .groupLabel, button span, button b) {
+    display: none;
+  }
+  .shell.compactRail .rail .railHead {
+    padding-left: 0;
+  }
+  .shell.compactRail .rail button {
+    justify-content: center;
+    padding: 0;
+  }
+  .shell.compactRail .rail button:hover span {
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  .shell .rail.active {
+    width: min(290px, 90vw);
+    z-index: 100;
+    animation: none;
+  }
+  .shell .rail:not(.active) {
+    display: none;
+  }
+  .shell .rail .railToggle,
+  .shell .rail.active .railToggle {
+    display: none;
+  }
+  .shell .rail .closeRail {
+    display: flex;
+  }
+  .shell .rail.active button {
+    min-height: 43px;
+  }
+  .shell .library input {
+    font-size: 16px;
+  }
+}
+.shell .scopePrompt,
+.shell .comparison {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.shell .comparison {
+  background: white;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+.shell .comparison > svg {
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+}
+.shell .comparison input {
+  width: 100%;
+  accent-color: var(--action);
+}
+.shell .comparison .pills button {
+  padding: 7px 10px;
+  font-size: 13px;
+  min-height: 36px;
+  border-radius: 8px;
+}
+.shell .comparison .pills button[aria-pressed="true"] {
+  background: var(--action);
+  color: white;
+}
+.shell .comparison .scroll {
+  max-height: 320px;
+}
+.shell .comparison.widePlot {
+  position: fixed;
+  inset: 3vh 3vw;
+  z-index: 120;
+  overflow: auto;
+  box-shadow: 0 0 0 100vmax #0d263c80;
+}
+.shell .comparison.widePlot > svg {
+  flex: none;
+  max-height: 50vh;
+}
+.shell .toolSource {
+  display: block;
+  font-size: 12px;
+  color: var(--action-text);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shell .rail.active {
+    animation: slideIn 200ms var(--ease-out);
+  }
+  .shell .freshTurn .comparison {
+    animation: kaya-enter 280ms var(--ease-out);
+  }
+  .shell .topLine {
+    transition: margin-left 210ms var(--ease-out);
+  }
+}
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: none;
+  }
+}
+.shell .library label input {
+  height: 38px;
+}
+.shell .library label:focus-within {
+  outline: 2px solid var(--action);
+}
+.shell .library .chatRow button {
+  min-height: 35px;
+}
+.shell .narration {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.shell .scopePrompt .btn {
+  justify-content: flex-start;
+  text-align: left;
+  padding: 16px;
+  min-height: 52px;
+}
+.shell .scopePrompt .btn:hover {
+  background: var(--wash);
+  border-color: var(--action-text);
+}
+.shell .scopePrompt .question {
+  align-self: flex-end;
+}
+.shell .scopePrompt h2 {
+  font-size: 21px;
+  margin: 16px 0 4px;
+}
+.shell .scopePrompt > button:last-child {
+  align-self: flex-start;
+  color: var(--muted);
+}
+.shell .conversation:has(.scopePrompt) .composer {
+  margin-top: auto;
+}
+.shell .comparison input[type="range"] {
+  padding: 0;
+  height: 20px;
+}
+.shell .rail button b {
+  color: var(--action);
+  margin-left: auto;
+}
+.shell .rail .workLink.selected b {
+  color: var(--action-text);
+}
+.shell .conversation .comparison button:focus-visible {
+  outline-offset: 2px;
+}
+
+.shell .rail .chatRow.chosen button[aria-current] {
+  font-weight: 600;
+}
+.shell .rail .chatRow {
+  border-radius: 9px;
+  transition: background-color 150ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .shell .rail .chatRow {
+    transition: none;
+  }
+}
+
+/* Conversational reports */
+.shell.chatting main,
+.shell.chatting main > section {
+  background: white;
+}
+.shell .conversation {
+  max-width: 840px;
+  color: #172033;
+}
+.shell .conversation .turn {
+  gap: 14px;
+  padding-bottom: 32px;
+  scroll-margin-bottom: 170px;
+}
+.shell .conversation .question {
+  background: #eff4ff;
+  color: #15294b;
+  border-radius: 20px;
+  padding: 11px 18px;
+  font:
+    500 16px/1.55 "Inter Variable",
+    sans-serif;
+  max-width: min(90%, 650px);
+}
+.shell .conversation .speaker {
+  display: none;
+}
+.shell .conversation .turn :is(p, .answerLead) {
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 740px;
+  color: #172033;
+  margin: 0;
+  white-space: pre-wrap;
+}
+.shell .turn .answerLead {
+  font-weight: 465;
+}
+.shell .conversation .toolSource,
+.shell .conversation .turn small,
+.replyContext {
+  color: #596579;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.shell .turn .toolSource {
+  order: 0;
+}
+.shell .turn > .answerBlock,
+.shell .turn > .evidence {
+  border: none;
+  padding: 0;
+}
+.shell .turn .comparison,
+.reportView,
+.shell.chatting .turn .draftCard {
+  background: white;
+  border: 1px solid #e0e7f1;
+  border-radius: 18px;
+  padding: 18px;
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  font-variant-numeric: tabular-nums;
+}
+
+.shell .turn .comparison button,
+.answerActions button,
+.answerActions summary {
+  font-size: 14px;
+  min-height: 36px;
+}
+.shell .turn .comparison .pills,
+.answerActions,
+.answerExports,
+.editContext {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.shell .answerActions button,
+.shell .answerActions summary,
+.editContext button {
+  border: none;
+  background: transparent;
+  color: #52637d;
+  padding: 6px 8px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 500;
+}
+.shell .answerActions button:hover,
+.shell .answerActions summary:hover {
+  background: #eff4ff;
+  color: #174cb2;
+}
+.answerActions small,
+.draftCard small,
+.turn details small {
+  display: block;
+}
+.shell .conversation .turn button.cite {
+  display: inline-grid;
+  place-items: center;
+  vertical-align: 2px;
+  background: #edf2fa;
+  color: #164797;
+  border: 0;
+  border-radius: 50%;
+  font-size: 12px;
+  min-height: 22px;
+  height: 22px;
+  width: 22px;
+  min-width: 22px;
+  padding: 0;
+  margin: 0 2px;
+  font-weight: 650;
+}
+.sourcePreview,
+.sourceDialog {
+  padding: 18px;
+  border: 1px solid #d9e3f2;
+  background: white;
+  box-shadow: 0 14px 48px #132c5924;
+  border-radius: 16px;
+  color: #172033;
+  text-align: left;
+  font:
+    14px/1.55 "Inter Variable",
+    sans-serif;
+}
+.sourcePreview {
+  display: grid;
+  gap: 6px;
+  width: min(310px, 92vw);
+  z-index: 9999;
+  cursor: pointer;
+}
+.sourcePreview strong {
+  color: #174cb2;
+}
+.sourceDialog {
+  width: min(760px, 96vw);
+  max-height: 85dvh;
+  overflow: auto;
+  margin: auto;
+}
+.sourceDialog::backdrop {
+  background: #13264847;
+}
+.dataMatrix {
+  overflow: auto;
+  max-height: 375px;
+  min-width: 0;
+}
+.dataMatrix table {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  width: 100%;
+  font-size: 14px;
+}
+.dataMatrix :is(td, th) {
+  text-align: right;
+  padding: 9px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e5eaf1;
+  color: #172033;
+}
+.dataMatrix th:first-child {
+  text-align: left;
+}
+.reportView > .row > strong {
+  font-size: 17px;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+.reportView > .row > strong::first-letter {
+  text-transform: uppercase;
+}
+.reportView > .row .picker {
+  min-width: min(112px, 100%);
+}
+.reportView > svg {
+  width: 100%;
+  height: auto;
+}
+.changeRow {
+  display: grid;
+  gap: 4px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5eaf1;
+  font-size: 14px;
+}
+.changeRow span {
+  color: #596579;
+}
+.changeRow strong {
+  color: #087254;
+}
+.shell .conversation .composer {
+  background: white;
+  border-color: #d0dced;
+  box-shadow:
+    0 6px 28px #16254910,
+    0 16px white;
+  padding: 12px 16px;
+}
+.shell .conversation .composer textarea {
+  line-height: 1.5;
+  min-height: 42px;
+}
+.editContext {
+  justify-content: space-between;
+  background: #eff4ff;
+  font-size: 14px;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+.editContext span {
+  max-width: 70%;
+}
+.shell .conversation :is(button, summary, input) {
+  scroll-margin-block: 94px 185px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .freshTurn .reportView,
+  .freshTurn .draftCard,
+  .sourcePreview {
+    animation: kaya-enter 220ms ease-out;
+  }
+  .freshTurn .comparison > svg,
+  .freshTurn .reportView > svg {
+    animation: kayaPlotIn 0.52s ease-out;
+  }
+}
+@keyframes kayaPlotIn {
+  from {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0.4;
+  }
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
+}
+@container (max-width:520px) {
+  .shell .turn .comparison,
+  .reportView,
+  .shell.chatting .turn .draftCard {
+    padding: 12px;
+    gap: 10px;
+  }
+  .shell .conversation .turn button:not(.cite) {
+    min-height: 42px;
+  }
+  .shell .conversation .turn :is(p, .answerLead) {
+    font-size: 16px;
+  }
+  .shell .conversation .composer {
+    padding: 10px;
+  }
+  .draftCard .pills {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 600px) {
+  .sourceDialog {
+    width: 100%;
+    max-width: 100%;
+    margin: auto 0 0;
+    border-radius: 20px 20px 0 0;
+    padding-bottom: 30px;
+  }
+}
+
+.shell .turn .draftCard {
+  width: 100%;
+  margin: 0;
+}
+.shell .conversation .jumpLatest {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 24px;
+  background: white;
+  color: #174cb2;
+  border: 1px solid #c6d4ed;
+  padding: 8px 14px;
+  box-shadow: 0 3px 12px #10245410;
+}
+
+@media (min-width: 1001px) {
+  .shell:not(.compactRail) .scopeBar:not(.sideScope) > .btn,
+  .shell.chatting.compactRail .rail .createChat {
+    display: none;
+  }
+}
+.shell .rail .trailEvent summary {
+  min-height: 48px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+.trailEvent summary span {
+  display: grid;
+  gap: 3px;
+}
+.shell .rail .trailEvent {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.shell .trailEvent small,
+.shell .trailEvent p,
+.trailOptions p {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.trailEvent > p,
+.trailEvent > small {
+  display: block;
+  padding: 0 10px 6px;
+}
+.shell .trailOptions summary {
+  font-size: 13px;
+  color: var(--muted);
+}
+.shell .answerActions > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.shell .answerActions > button[aria-expanded="true"] {
+  background: var(--tint);
+  color: var(--action);
+}
+.shell .answerActions button[aria-expanded="true"] .lucide-chevron-down {
+  rotate: 180deg;
+}
+.shell .answerActions svg.lucide {
+  width: 15px;
+  height: 15px;
+}
+.shell .activityInfo,
+.shell .secondaryActions {
+  background: var(--wash);
+  border-radius: 10px;
+  padding: 10px 12px;
+  overflow-wrap: anywhere;
+}
+.shell .activityInfo {
+  display: grid;
+  gap: 5px;
+}
+@media (min-width: 521px) {
+  .answerActions .shortAction .wideHidden {
+    display: none;
+  }
+}
+@media (max-width: 520px) {
+  .shell .turn .answerActions:not(.secondaryActions) button:not(.cite) {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 8px;
+  }
+  .shell .answerActions .shortAction span {
+    display: none;
+  }
+  .shell .answerActions .shortAction .lucide-chevron-down {
+    display: none;
+  }
+  .shell .answerActions .shortAction svg.lucide {
+    width: 18px;
+    height: 18px;
+  }
+  .shell .answerActions {
+    gap: 2px;
+  }
+  .shell .answerActions button {
+    padding-inline: 6px;
+    min-height: 44px;
+  }
+  .shell .scopeBar:not(.sideScope) .btn {
+    font-size: 0;
+    gap: 0;
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+  }
+}
+
+.shell.chatting section:has(.conversation) > .compactContext {
+  display: none;
+}
+dialog.sourceDialog {
+  margin: 0 0 0 auto;
+  width: min(560px, 48vw);
+  height: 100dvh;
+  max-height: 100dvh;
+  border-radius: 18px 0 0 18px;
+  padding: clamp(16px, 2vw, 28px);
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+dialog.sourceDialog::backdrop {
+  background: #13264821;
+}
+body:has(dialog.sourceDialog[open]) {
+  overflow: hidden;
+}
+.voiceTools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 13px;
+  color: #33486d;
+  overflow-wrap: anywhere;
+}
+.voiceTools small {
+  flex-basis: 100%;
+  max-height: 4em;
+  overflow: auto;
+}
+.shell .composer:has(.voiceTools) .row,
+.shell .composer:has(.voiceTools) .pills {
+  flex-wrap: wrap;
+}
+.shell .conversation .scopeBar small {
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+@media (max-width: 820px) {
+  dialog.sourceDialog {
+    width: 100%;
+    height: 82dvh;
+    margin: auto 0 0;
+    border-radius: 18px 18px 0 0;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom));
+  }
+  .voiceTools button {
+    min-height: 44px;
+  }
+}
+.sourceDialog .sourceRows :is(th, td) {
+  white-space: nowrap;
+  text-align: left;
+  cursor: auto;
+  overflow-wrap: normal;
+}
+.sourceDialog .sourceRows th {
+  position: sticky;
+  top: 0;
+  background: #f2f6fd;
+}
+.sourceDialog .sourceRows tr:hover td {
+  background: #f6f9fe;
+}
+.sourceDialog .sourceRows td:first-child {
+  font-weight: 600;
+}
+@media (max-width: 820px) {
+  .sourceDialog .sourceRows thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .sourceDialog .sourceRows :is(table, tbody, tr, td) {
+    display: block;
+  }
+  .sourceDialog .sourceRows tr {
+    padding-block: 8px;
+    border-bottom: 1px solid #e5eaf1;
+  }
+  .sourceDialog .sourceRows td {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    border: 0;
+    padding: 3px 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: right;
+  }
+  .sourceDialog .sourceRows td::before {
+    content: attr(data-field);
+    color: #536582;
+    font-weight: 450;
+  }
+}
+
+#voiceShelf:empty,
+.voiceDock:empty {
+  display: none;
+}
+.shell .composer:has(.voiceDock > *) > :is(textarea, .row) {
+  display: none;
+}
+.shell .composer:has(.voiceDock > *) {
+  border-color: #adc5f5;
+  background: linear-gradient(162deg, #f5f9ff, #fff 60%);
+  box-shadow:
+    0 8px 28px #15388012,
+    0 32px 0 8px white;
+}
+.voiceChoice,
+.voiceTools.voicePanel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  color: #536583;
+  font:
+    14px/1.45 "Inter Variable",
+    sans-serif;
+  overflow-wrap: anywhere;
+  max-height: min(66dvh, 390px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 3px;
+}
+.voicePanel.voiceAway {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 16;
+  width: min(364px, calc(100vw - 32px));
+  background: white;
+  border: 1px solid #ccdaf2;
+  box-shadow: 0 12px 40px #132c5929;
+  border-radius: 20px;
+  padding: 14px;
+  max-height: calc(100dvh - 110px);
+}
+.voiceHeading,
+.voiceActions,
+.voiceOptions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.voiceHeading > button {
+  margin-left: auto;
+}
+.voiceHeading strong,
+.voiceOptions strong {
+  margin: 0;
+  letter-spacing: -0.015em;
+  display: block;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: #14274b;
+}
+.voiceState {
+  min-width: 0;
+}
+.voiceState > span,
+.voiceHeading > span,
+.voiceChoice p {
+  font-size: 13px;
+  margin: 0;
+  color: #506281;
+}
+.voiceChoice p {
+  padding: 0 4px;
+}
+.voiceHeading > svg {
+  margin-inline: 8px;
+  flex-shrink: 0;
+}
+.voiceWave {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 44px;
+  height: 44px;
+  background: #e3eeff;
+  border-radius: 50%;
+  flex: none;
+}
+.voiceWave i {
+  width: 2px;
+  border-radius: 4px;
+  background: #1654d8;
+  transform: scaleY(var(--level, 0.4));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .voiceWave i {
+    transition: transform 115ms linear;
+  }
+}
+.voiceDock :is(.voiceChoice, .voicePanel) button,
+.voiceAway button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font: inherit;
+  font-weight: 550;
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+  border-radius: 12px;
+  background: #eef4fd;
+  color: #193967;
+  border: 0;
+  padding: 0 12px;
+}
+:is(.voiceDock, .voiceAway) button svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+:is(.voiceDock, .voiceAway) .voiceHeading button {
+  background: transparent;
+  padding: 0;
+}
+.voiceOptions {
+  align-items: stretch;
+}
+.shell .voiceChoice .voiceOptions button {
+  justify-content: start;
+  align-items: start;
+  text-align: left;
+  flex: 1;
+  gap: 12px;
+  padding: 14px;
+  font-size: 13px;
+  font-weight: 430;
+  line-height: 1.5;
+  background: white;
+  border: 1px solid #d9e4f6;
+  color: #485d7e;
+}
+.voiceOptions strong {
+  margin-bottom: 3px;
+}
+.shell .voiceOptions button svg {
+  margin-top: 2px;
+  color: #1556d9;
+  width: 20px;
+  height: 20px;
+}
+.voiceActions {
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+:is(.voiceDock, .voiceAway) .voiceActions button:last-child {
+  background: #152c51;
+  color: white;
+}
+.voiceActions svg {
+  fill: currentColor;
+}
+:is(.voiceDock, .voiceAway) button:hover {
+  box-shadow: inset 0 0 0 1px #729ce9;
+}
+:is(.voiceDock, .voiceAway) :is(button, .voiceHistory):focus-visible {
+  outline: 2px solid #1955d6;
+  outline-offset: 1px;
+}
+.dictationHint {
+  margin: 0 4px;
+  color: var(--muted);
+  grid-column: 1/-1;
+}
+.voiceHistory {
+  max-height: min(140px, 18dvh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-inline: 4px;
+}
+.voiceHistory p {
+  margin: 8px 0 0;
+  color: #536583;
+  font-size: 14px;
+}
+.voiceHistory p:first-child {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #162748;
+}
+.voicePanel.voiceAway .voiceAnswer {
+  justify-content: space-between;
+  text-align: left;
+  color: #1246ae;
+  padding: 9px 12px;
+}
+.voiceAnswer span:first-child {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.voicePanel.voiceMini {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+  padding-block: 3px;
+}
+.voiceMini .voiceActions {
+  grid-column: 2;
+  grid-row: 1;
+  gap: 4px;
+}
+.voiceMini .voiceAnswer {
+  grid-column: 1/-1;
+}
+.voiceMini.voiceAway {
+  padding: 8px;
+}
+.voiceMini .voiceActions button span {
+  display: none;
+}
+.voiceMini .voiceHeading {
+  gap: 4px;
+}
+.voiceMini .voiceHeading strong {
+  font-size: 13px;
+}
+.voiceMini .voiceWave {
+  width: 30px;
+  background: transparent;
+}
+.voiceMini:has(.voiceActions button:nth-child(3)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.voiceMini:has(.voiceActions button:nth-child(3)) .voiceActions {
+  grid-column: 1;
+  grid-row: 2;
+}
+@container (max-width:540px) {
+  .voiceOptions {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .shell .voiceChoice .voiceOptions button {
+    padding: 10px;
+  }
+  .voiceActions button {
+    flex: auto;
+  }
+}
+@media (max-width: 1000px) {
+  .shell main:has(#voiceShelf:not(:empty)) {
+    grid-template-rows: var(--top) minmax(0, 1fr) auto auto;
+  }
+  #voiceShelf:not(:empty) {
+    padding: 6px 12px;
+    background: white;
+    border-top: 1px solid var(--border);
+  }
+  #voiceShelf .voicePanel.voiceAway {
+    position: static;
+    margin: auto;
+    width: 100%;
+    max-width: 720px;
+    box-shadow: none;
+    background: var(--wash);
+    border-radius: 14px;
+  }
+  .voicePanel.voiceAway {
+    right: 12px;
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    max-height: calc(100dvh - 154px);
+    width: min(354px, calc(100vw - 24px));
+  }
+}
+@media (max-height: 520px) {
+  .voiceChoice,
+  .voiceTools.voicePanel {
+    max-height: 54dvh;
+  }
+  .shell .conversation .composer:has(.voiceDock > *) {
+    position: sticky;
+    bottom: 6px;
+    margin-top: 6px;
+    padding: 6px;
+  }
+  .voiceHistory {
+    max-height: 12dvh;
+  }
+  .voicePanel .voiceHeading span {
+    display: none;
+  }
+  .voiceChoice,
+  .voiceTools.voicePanel {
+    gap: 5px;
+  }
+  .shell .voiceOptions button {
+    padding: 7px;
+  }
+  #voiceShelf .voicePanel.voiceAway:not(.voiceMini) {
+    position: fixed;
+    bottom: 68px;
+    right: 12px;
+    width: min(380px, calc(100vw - 24px));
+    background: white;
+    box-shadow: var(--elevation);
+  }
+}
+
+@container (min-width:541px) {
+  .voiceDock .voicePanel:not(.voiceMini) {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .voiceDock .voicePanel:not(.voiceMini) .voiceActions {
+    grid-row: 1;
+    grid-column: 2;
+  }
+  .voiceHistory {
+    grid-column: 1/-1;
+  }
+}
+.chatDialog {
+  margin: auto;
+  border: 1px solid var(--border);
+  max-height: 90dvh;
+  width: min(410px, calc(100vw - 32px));
+  border-radius: 20px;
+  color: var(--ink);
+  background: white;
+  box-shadow: 0 14px 60px #091c4136;
+}
+.chatDialog::backdrop {
+  background: #11224159;
+}
+.chatDialog form {
+  display: grid;
+  padding: 22px;
+  gap: 18px;
+}
+.chatDialog :is(label, p) {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.chatDialog input {
+  border: 1px solid var(--control);
+  border-radius: 10px;
+  padding: 10px 12px;
+  min-height: 44px;
+  width: 100%;
+  min-width: 0;
+  font-size: 16px;
+  color: var(--ink);
+}
+.chatDialog form > div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.chatDialog button {
+  padding: 0 16px;
+  border-radius: 10px;
+  min-height: 44px;
+}
+.chatDialog [data-remove="true"] {
+  background: var(--danger);
+  color: white;
+}
+.chatDialog [data-remove="true"]:hover {
+  background: #831d2c;
+}
+@media (max-width: 1000px) {
+  .chatControls button,
+  .shell .rail .chatRow .chatMenuTrigger {
+    min-height: 44px;
+  }
+  .shell .rail .chatRow .chatMenuTrigger {
+    flex-basis: 44px;
+  }
+}
+
+.metricBreakdown {
+  border-top: 1px solid var(--border);
+  padding-block: 8px;
+}
+.metricBreakdown > summary {
+  cursor: pointer;
+  font-weight: 550;
+  padding-block: 10px;
+  color: var(--action);
+}
+.metricBreakdown > summary::first-letter {
+  text-transform: uppercase;
+}

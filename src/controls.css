@@ -1,0 +1,625 @@
+/* Selection controls and their floating surfaces. */
+select.formValue {
+  position: absolute;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  clip-path: inset(50%);
+  pointer-events: none;
+  border: none;
+}
+button.picker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font: inherit;
+  font-weight: 500;
+  font-size: 13px;
+  text-align: left;
+  line-height: 1.45;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 39px;
+  padding: 8px 11px;
+  border: 1px solid var(--control);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 10px;
+}
+.picker span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 26ch;
+}
+.picker svg {
+  color: var(--muted);
+  width: 15px;
+}
+.picker:hover,
+.picker[aria-expanded="true"] {
+  border-color: var(--action);
+  background: var(--tint);
+}
+.picker[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+.editform .picker,
+.drawer label .picker,
+.filterBody .picker {
+  width: 100%;
+}
+.pickerPanel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow:
+    0 8px 30px #10295b22,
+    0 2px 5px #10295b12;
+  padding: 5px;
+  z-index: 1000;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.pickerOptions {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  min-height: 0;
+  scroll-padding: 4px;
+}
+.pickerOptions:focus {
+  outline: none;
+}
+.pickerOptions [role="option"],
+.pickerFind {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  overflow-wrap: anywhere;
+}
+.pickerOptions [role="option"] {
+  justify-content: space-between;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.pickerOptions [aria-selected="true"] {
+  color: var(--action);
+  font-weight: 620;
+}
+.pickerOptions:not(:has([role="option"]:hover)) [data-active="true"],
+.pickerOptions [role="option"]:hover {
+  background: var(--tint);
+}
+.pickerOptions:focus-visible:not(:has([role="option"]:hover))
+  [data-active="true"] {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+.pickerFind {
+  border-bottom: 1px solid var(--border);
+}
+.pickerPanel .pickerFind input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  outline: 0;
+  font: inherit;
+}
+.pickerFind:focus-within {
+  border-color: var(--focus);
+}
+.pickerPanel p {
+  padding: 12px;
+}
+.wideFilters {
+  display: contents;
+}
+.shell .phoneFilters,
+.compactContext,
+.filterSheet:not([open]) {
+  display: none;
+}
+.filterSheet[open] {
+  position: fixed;
+  inset: auto 0 0;
+  margin: 0 auto;
+  width: min(100%, 520px);
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  max-height: 90dvh;
+  padding: 16px 16px max(16px, env(safe-area-inset-bottom));
+  border-radius: 18px 18px 0 0;
+  background: white;
+  color: var(--ink);
+  box-shadow: 0 -12px 48px #10295b21;
+}
+.filterSheet::backdrop {
+  background: #10253370;
+}
+.filterSheet .filterBody {
+  display: grid;
+  gap: 10px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 8px;
+  margin: 8px -8px;
+  min-height: 0;
+}
+.filterSheet footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.filterSheet footer button:first-child {
+  margin-right: auto;
+}
+.filterSheet [role="alert"] {
+  color: var(--danger);
+}
+.shell .workspaceStatus {
+  padding-block: 12px;
+  gap: 8px 20px;
+  justify-content: flex-start;
+  line-height: 1.5;
+}
+.workspaceStatus > :last-child:not(small) {
+  margin-inline-start: auto;
+}
+.workspaceStatus small[role="alert"] {
+  flex-basis: 100%;
+  color: var(--danger);
+}
+.shell.chatting .workspaceStatus {
+  border-bottom: 1px solid var(--border);
+}
+.shell.chatting .workspaceStatus .portfolioTotals {
+  display: none;
+}
+.workspaceStatus .contactNotice {
+  color: var(--warning);
+  font-weight: 600;
+}
+.shell .account > div {
+  max-width: 14ch;
+  overflow-wrap: anywhere;
+}
+.shell .topLine .profile {
+  min-height: 42px;
+}
+.shell .compactContext {
+  font-size: 12px;
+  font-weight: 550;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  margin: 0 0 12px;
+}
+.shell.chatting .compactContext {
+  margin: 10px 0 0;
+}
+.shell .empty .btn {
+  margin: 12px auto;
+}
+.shell .scopeBar > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.shell .scopeBar .btn {
+  flex-shrink: 0;
+}
+.shell .composer .picker {
+  background: transparent;
+  border: 0;
+  color: var(--action);
+}
+/* Let the status row take its actual height before centering the welcome. */
+.shell.chatting main > section:has(.welcome) {
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 1001px) {
+  .shell.chatting main > section:has(.welcome) {
+    min-height: calc(100dvh - var(--top));
+  }
+}
+.shell.chatting section > div:has(> .conversation .welcome) {
+  display: flex;
+  flex: 1 0 auto;
+}
+.shell.chatting .conversation:has(.welcome) {
+  width: 100%;
+  flex: 1 0 auto;
+  min-height: 0;
+  margin-block: 0;
+}
+.suggestions:has(> :only-child) {
+  display: flex;
+  justify-content: center;
+}
+.suggestions button:only-child {
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 24px;
+}
+.suggestions button:only-child svg:last-child {
+  position: static;
+}
+.shell .conversation:has(.welcome) {
+  justify-content: center;
+}
+.shell .conversation .welcome {
+  margin: 0;
+  padding: 12px 0;
+}
+@media (max-height: 720px) {
+  .shell.chatting .conversation:has(.welcome) {
+    gap: 8px;
+  }
+  .shell.chatting .conversation .welcome {
+    padding: 0;
+  }
+  .welcome .suggestions {
+    margin-top: 12px;
+  }
+  .welcome .suggestions button {
+    padding-block: 10px;
+  }
+}
+.shell .conversation:has(.welcome) .scopeBar {
+  margin-bottom: auto;
+}
+.shell .conversation:has(.welcome) .composer {
+  margin: 0 0 auto;
+}
+.shell .drawer .conversation:has(.welcome) .composer {
+  margin-bottom: 0;
+}
+@media (max-width: 1150px) {
+  .shell .compactContext {
+    display: block;
+  }
+}
+.shell .caseAsk {
+  display: none;
+}
+.mobileScope {
+  display: none;
+}
+@media (max-width: 700px) {
+  .shell .wideFilters {
+    display: none;
+  }
+  .shell .phoneFilters {
+    display: inline-flex;
+  }
+  .shell .phoneFilters.applied {
+    order: 3;
+    flex-basis: 100%;
+    overflow-wrap: anywhere;
+  }
+  .shell .scopeChips {
+    display: none;
+  }
+  .filterBody .mobileScope {
+    display: block;
+    min-width: 0;
+  }
+  .shell .filterBody .mobileScope .picker {
+    width: 100%;
+  }
+  .shell .pad .toolbar {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .shell .toolbar.dates > label {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+  .shell .toolbar.dates .pills {
+    flex-wrap: wrap;
+  }
+  .shell .picker,
+  .shell .phoneFilters,
+  .pickerOptions [role="option"],
+  .filterSheet button {
+    min-height: 44px;
+  }
+  .pickerPanel .pickerFind input {
+    font-size: 16px;
+  }
+  .shell .topLine .quickAsk {
+    display: none;
+  }
+  .shell .caseAsk {
+    display: flex;
+  }
+  .shell .topLine .account button {
+    white-space: nowrap;
+  }
+  .shell .topLine .search {
+    min-width: 0;
+  }
+  .shell .topLine .search input {
+    min-width: 0;
+  }
+}
+
+/* Keep native disclosure semantics and one visual treatment across surfaces. */
+:is(.shell, .sourceDialog) details > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  padding: 8px 6px;
+  min-height: 36px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 540;
+  color: var(--ink, #233653);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+:is(.shell, .sourceDialog) summary::-webkit-details-marker {
+  display: none;
+}
+:is(.shell, .sourceDialog) details > summary::after {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: 0 5px 0 auto;
+  border: solid currentColor;
+  border-width: 0 1.6px 1.6px 0;
+  transform: rotate(-45deg);
+  opacity: 0.75;
+}
+:is(.shell, .sourceDialog) details[open] > summary::after {
+  transform: rotate(45deg);
+}
+:is(.shell, .sourceDialog) details[open] > summary {
+  color: var(--action);
+  margin-bottom: 6px;
+}
+:is(.shell, .sourceDialog) details > summary:hover {
+  background: var(--wash, #f1f5fb);
+}
+.shell .history summary span {
+  display: grid;
+  gap: 4px;
+}
+.shell .monthRow {
+  border-radius: 8px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 10px;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.shell .monthRow b {
+  text-align: right;
+}
+.shell .monthRow[aria-pressed="true"] {
+  color: var(--action);
+  background: var(--tint);
+}
+.shell .heading :is(button.btn, button.primary) {
+  border-radius: 10px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+}
+.shell
+  :is(
+    button.mobile,
+    button.textAction,
+    .composer button,
+    .period button,
+    .check,
+    .caseSelect,
+    .casegrid button,
+    .barrow
+  ) {
+  min-height: 36px;
+}
+.shell :is(button.mobile, .composer button) {
+  min-width: 36px;
+  justify-content: center;
+}
+.shell :is(button, summary):focus-visible {
+  outline: 2px solid var(--action);
+  outline-offset: 2px;
+}
+@media (max-width: 1000px), (pointer: coarse) {
+  .shell
+    :is(
+      button.mobile,
+      button.textAction,
+      .composer button,
+      .casegrid button,
+      .barrow,
+      .period button,
+      .check,
+      .caseSelect,
+      .answerActions button,
+      .heading button,
+      .monthRow,
+      details > summary,
+      .attention
+    ) {
+    min-height: 44px;
+  }
+  .shell :is(button.mobile, .composer button) {
+    min-width: 44px;
+  }
+}
+.shell .monthRow[aria-pressed] {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.shell .monthRow span {
+  min-width: 0;
+}
+.shell .receiptList .monthRow small {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.shell .caseSelect {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  cursor: pointer;
+}
+@media (max-width: 1000px), (pointer: coarse) {
+  .shell .caseSelect,
+  .shell .period button {
+    min-width: 44px;
+  }
+}
+
+/* Shared ledger and audit filter geometry */
+.shell .ledgerPanel {
+  container-type: inline-size;
+}
+.ledgerFilters {
+  display: grid;
+  grid-template-columns: 124px minmax(142px, 1fr) auto auto 144px;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+.ledgerFilters h2 {
+  white-space: nowrap;
+}
+.ledgerFilters label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  min-width: 0;
+}
+.shell
+  :is(.ledgerFilters, .wideFilters:where(.dates *))
+  :is(input[type="date"], .picker, .ledgerSearch),
+.shell .toolbar.dates > label {
+  background: white;
+  color: var(--ink);
+  font-size: 13px;
+  height: 40px;
+  min-width: 0;
+  padding: 0 10px;
+  border: 1px solid #ccd7e8;
+  border-radius: 9px;
+}
+.shell :is(.ledgerFilters, .wideFilters:where(.dates *)) input[type="date"] {
+  width: 142px;
+}
+.shell
+  :is(.ledgerFilters, .wideFilters:where(.dates *))
+  :is(
+    .picker:hover,
+    .picker[aria-expanded="true"],
+    label:focus-within,
+    input[type="date"]:focus
+  ) {
+  border-color: var(--action);
+}
+.shell .ledgerSearch input,
+.shell .toolbar.dates > label input {
+  width: 100%;
+  min-width: 0;
+  outline: none;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  color: var(--ink);
+  font-size: 13px;
+  background: transparent;
+}
+.shell :is(.ledgerSearch, .toolbar.dates > label) svg {
+  flex: none;
+  color: var(--muted);
+  width: 16px;
+}
+.shell .ledgerFilters .picker {
+  width: 100%;
+}
+.ledgerReset {
+  grid-row: 2;
+  grid-column: 1/-1;
+  justify-self: end;
+}
+@container (max-width:880px) {
+  .ledgerFilters {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .ledgerFilters .ledgerSearch {
+    grid-column: 1/-1;
+  }
+  .ledgerFilters .picker {
+    grid-row: 1;
+    grid-column: 2;
+    justify-self: end;
+    max-width: 170px;
+  }
+  .shell .ledgerFilters input[type="date"] {
+    width: 100%;
+    max-width: 100%;
+  }
+  .ledgerReset {
+    grid-row: 4;
+  }
+}
+@container (max-width:490px) {
+  .ledgerFilters {
+    padding: 14px;
+    gap: 10px;
+  }
+  .ledgerFilters label:not(.ledgerSearch) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+  .shell .ledgerFilters input[type="date"] {
+    padding-inline: 5px;
+  }
+  .shell .ledgerFilters :is(input[type="date"], .ledgerSearch, .picker) {
+    height: 44px;
+  }
+}
+@media (min-width: 701px) {
+  .shell .toolbar.dates .pills {
+    grid-column: 4/-1;
+    gap: 10px;
+  }
+  .shell .toolbar.dates.personal > label {
+    grid-column: span 2;
+  }
+  .shell .toolbar.dates .pills .btn {
+    height: 40px;
+  }
+}
+@media (max-width: 700px) {
+  .shell .toolbar.dates > label {
+    flex: 1 1 140px;
+  }
+  .shell .toolbar.dates .pills {
+    flex-basis: 100%;
+    justify-content: flex-end;
+  }
+  .shell .toolbar.dates > label,
+  .shell .toolbar.dates .phoneFilters.btn {
+    height: 44px;
+  }
+}

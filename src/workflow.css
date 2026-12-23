@@ -1,0 +1,214 @@
+.shell .scopeChoice {
+  display: block;
+  color: var(--action-text);
+  background: var(--tint);
+  font-weight: 600;
+  padding: 7px 10px;
+  margin: 5px 0;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 13px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.shell .callJump,
+.shell .backTeam {
+  display: none;
+}
+.shell .roleDesk .tabs {
+  width: fit-content;
+}
+.shell .editform:focus,
+.shell #record:focus {
+  scroll-margin: 90px;
+  outline-offset: 5px;
+}
+.shell .desk .queue small {
+  line-height: 1.55;
+}
+.shell .routehead p,
+.shell .routehead small {
+  color: inherit;
+}
+.shell .routehead h1 {
+  margin-block: 6px;
+}
+.shell .drawer input[type="search"] {
+  width: 100%;
+}
+@media (max-width: 900px) {
+  .signin {
+    display: block;
+    max-width: 440px;
+    margin: 16px auto;
+  }
+  .signin .art {
+    display: none;
+  }
+  .signin .login {
+    width: 100%;
+    padding: 22px;
+  }
+  .shell .roleDesk.inspecting > article:first-child,
+  .shell .roleDesk:not(.inspecting) > article:last-child {
+    display: none;
+  }
+  .shell .roleDesk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shell .backTeam,
+  .shell .callJump {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .shell .desk .queue {
+    max-height: 160px;
+  }
+  .shell .desk .stack {
+    gap: 10px;
+  }
+  .shell .editform {
+    scroll-margin-bottom: 100px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shell .scopeChoice,
+  .shell .roleDesk.inspecting > article:last-child {
+    animation: kaya-enter 180ms var(--ease-out);
+  }
+}
+
+.shell .holdSummary {
+  align-self: stretch;
+  justify-content: space-between;
+  text-align: left;
+  gap: 10px;
+  line-height: 1.45;
+  min-height: 44px;
+}
+.shell .holdSummary svg {
+  flex: none;
+}
+@media (max-width: 620px) {
+  .shell .heading.operationHeading .pills {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .shell .operationHeading .pills button:first-child {
+    grid-column: 1/-1;
+  }
+  .shell .heading.operationHeading .pills button {
+    justify-content: center;
+    padding: 8px 5px;
+    min-height: 44px;
+    gap: 5px;
+  }
+  .shell .heading.operationHeading .pills svg {
+    flex: none;
+  }
+}
+
+.shell .branches td:first-child button {
+  white-space: nowrap;
+  min-height: 32px;
+  color: var(--action-text);
+  font-weight: 600;
+}
+@media (max-width: 760px) {
+  .shell .scroll .branches,
+  .shell .scroll .branches tbody {
+    display: block;
+    width: 100%;
+  }
+  .shell .scroll .branches thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .shell .scroll .branches tr {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 6px;
+    padding: 14px;
+    border-top: 1px solid var(--border);
+  }
+  .shell .scroll .branches tr td {
+    display: block;
+    min-width: 0;
+    max-width: none;
+    padding: 0;
+    border: none;
+    white-space: normal;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 550;
+  }
+  .shell .scroll .branches tr td:first-child button {
+    width: 100%;
+    min-height: 44px;
+    font-size: 14px;
+  }
+  .shell .scroll .branches tr td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-weight: 450;
+    font-size: 12px;
+    line-height: 1.35;
+    margin-bottom: 4px;
+  }
+  .shell .scroll .branches tr td:nth-child(n + 4) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .shell .scroll .branches tr:hover {
+    background: var(--wash);
+  }
+}
+
+.importFile {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.shell .drawer .importFile input {
+  width: 100%;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 450;
+  border-color: var(--control);
+  padding: 6px;
+  cursor: pointer;
+}
+.importFile input::file-selector-button {
+  background: var(--tint);
+  font-weight: 550;
+  color: var(--action-text);
+  border-radius: 7px;
+  padding: 9px 10px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+.importFile input:hover::file-selector-button {
+  background: #d8e7ff;
+}
+.shell .drawer .mapping {
+  grid-template-columns: minmax(94px, 38%) minmax(0, 1fr);
+}
+.shell .importResult {
+  scroll-margin: 80px 0 16px;
+}
+.shell .importResult .warning button {
+  margin-top: 8px;
+  min-height: 40px;
+  color: var(--action-text);
+  font-weight: 550;
+}

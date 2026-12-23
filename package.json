@@ -1,0 +1,46 @@
+{
+  "name": "kaya",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test test/*.test.mjs",
+    "test:hosted": "node test/hosted.mjs",
+    "test:ask": "node test/ask-ui.mjs",
+    "test:ui": "node test/ui.mjs",
+    "build:pages": "tsc --noEmit && node cloud/build.mjs",
+    "test:visual": "node test/visual.mjs",
+    "test:interaction": "node test/interaction.mjs",
+    "test:motion": "node test/motion.mjs",
+    "test:remediation": "node test/remediation.mjs",
+    "test:reports": "node test/ask-reports.mjs",
+    "test:copilot": "node test/copilot.mjs",
+    "test:home": "node test/home.mjs",
+    "test:pages": "node test/pages-home.mjs"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.27.20",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/noto-sans-devanagari": "^5.3.2",
+    "@supabase/supabase-js": "^2.120.1",
+    "csv-parse": "^7.0.3",
+    "lucide-react": "^0.546.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tabbable": "^6.5.3"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@electric-sql/pglite": "^0.6.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}

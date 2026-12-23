@@ -1,0 +1,150 @@
+ID,Role,Turn,Question,Planner,Follow-up,Quota replay,Model replay
+39,Manager,1,How many cases are in Pune?,local or unused,group diagnostic,64 matching cases.,64 matching cases.
+45,Manager,7,Which city has the largest outstanding balance?,live individual,group diagnostic,"Pune leads with ₹42,96,000.","Pune leads with ₹42,96,000."
+47,Manager,9,What is the total outstanding for those three?,local or unused,group diagnostic,"Top 3 · All visible cases · Total outstanding is ₹4,07,000 across 3 cases.","Top 3 · All visible cases · Total outstanding is ₹4,07,000 across 3 cases."
+48,Manager,10,Show monthly net collections for six months,local or unused,group diagnostic,Here’s how net collections changed over the last 6 complete months.,Here’s how net collections changed over the last 6 complete months.
+49,Manager,11,Which month was best?,local or unused,group diagnostic,"Highest net collections · 2026-08 · ₹8,71,050.","Highest net collections · 2026-08 · ₹8,71,050."
+50,Manager,12,What about the worst month?,local or unused,group diagnostic,"Lowest net collections · 2026-11 · ₹3,33,833.","Lowest net collections · 2026-11 · ₹3,33,833."
+57,Manager,19,How many cases are open?,local or unused,group diagnostic,"248 open cases, including 8 on hold.","248 open cases, including 8 on hold."
+62,Manager,5,Show the proposal,local or unused,local or unused,The latest proposal covers 2 actions. Use the original proposal above to review its details and status.,The latest proposal covers 2 actions. Use the original proposal above to review its details and status.
+66,Manager,9,What about telecallers?,local or unused,group diagnostic,"Meera Nair leads with ₹55,841. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹55,841. Based on current case ownership, not individual credit for results."
+67,Manager,10,By outstanding,local or unused,group diagnostic,"Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results."
+69,Manager,12,Why those?,local or unused,group diagnostic,KL-10545 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1,KL-10545 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1
+71,Manager,14,How many cases are in Mumbai?,local or unused,group diagnostic,40 matching cases.,40 matching cases.
+75,Field,3,Why these?,local or unused,group diagnostic,KL-10548 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1,KL-10548 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1
+76,Field,4,How many are on hold?,group diagnostic,group diagnostic,0 matching cases.,0 matching cases.
+77,Field,5,How many cases are in Pune?,local or unused,group diagnostic,5 matching cases.,5 matching cases.
+80,Field,8,List overdue follow-ups,local or unused,group diagnostic,"overdue follow-ups · 0 cases, excluding holds.","overdue follow-ups · 0 cases, excluding holds."
+85,Field,13,What did I collect last month?,live individual,group diagnostic,"Net collections for Current scope came to ₹4,970.","Net collections for Current scope came to ₹4,970."
+86,Field,14,Show me my most overdue case,local or unused,group diagnostic,1 case ranked by dpd.,1 case ranked by dpd.
+88,Field,16,Show my open cases,local or unused,group diagnostic,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+90,Telecaller,1,How many cases are assigned to me?,group diagnostic,group diagnostic,63 matching cases.,63 matching cases.
+92,Telecaller,3,Why?,local or unused,group diagnostic,KL-10710 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 100 DPD.  1,KL-10710 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 100 DPD.  1
+93,Telecaller,4,Can I call these now?,local or unused,group diagnostic,"1 case has no recorded hold, closure or call restriction. Check eligibility on the case before any contact.","1 case has no recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+97,Telecaller,8,Which cases have broken promises?,local or unused,group diagnostic,I found 21 matching cases.,I found 21 matching cases.
+98,Telecaller,9,"Of those, how many have more than 90 DPD?",local or unused,group diagnostic,1 matching case.,1 matching case.
+99,Telecaller,10,Show all my cases,local or unused,group diagnostic,I found 63 matching cases.,I found 63 matching cases.
+101,Telecaller,12,Show my collections last month,local or unused,group diagnostic,"Net collections for Current scope came to ₹95,994.","Net collections for Current scope came to ₹95,994."
+102,Telecaller,13,How many calls did I make yesterday?,group diagnostic,local or unused,The case history doesn’t verify your personal activity. I can count recorded events on your assigned cases.,The case history doesn’t verify your personal activity. I can count recorded events on your assigned cases.
+105,Telecaller,16,And Pune?,local or unused,group diagnostic,I found 10 matching cases.,I found 10 matching cases.
+107,Executive,1,Compare Pune and Mumbai last month,local or unused,group diagnostic,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai."
+108,Executive,2,Which city led?,local or unused,group diagnostic,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai."
+109,Executive,3,Show the last 3 months instead,local or unused,group diagnostic,"Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai.","Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai."
+110,Executive,4,Exclude NPA,local or unused,group diagnostic,"Pune led by ₹46,793. Net collections were ₹3,64,220 in Pune and ₹3,17,427 in Mumbai.","Pune led by ₹46,793. Net collections were ₹3,64,220 in Pune and ₹3,17,427 in Mumbai."
+111,Executive,5,Show weekly,local or unused,group diagnostic,"Pune led by ₹46,793. Net collections were ₹3,64,220 in Pune and ₹3,17,427 in Mumbai.","Pune led by ₹46,793. Net collections were ₹3,64,220 in Pune and ₹3,17,427 in Mumbai."
+112,Executive,6,Now include NPA,local or unused,group diagnostic,"Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai.","Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai."
+113,Executive,7,Which city won?,local or unused,group diagnostic,"Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai.","Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai."
+114,Executive,8,What is the total outstanding?,live individual,group diagnostic,"All visible cases · Total outstanding is ₹1,74,07,000 across 248 cases.","All visible cases · Total outstanding is ₹1,74,07,000 across 248 cases."
+115,Executive,9,Which city has the most cases?,live individual,group diagnostic,Pune leads with 64.,Pune leads with 64.
+116,Executive,10,Rank field agents by outstanding,local or unused,group diagnostic,"Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results.","Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results."
+117,Executive,11,And telecallers?,local or unused,group diagnostic,"Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results."
+118,Executive,12,Show net collections for 12 months,local or unused,group diagnostic,Here’s how net collections changed over the last 12 complete months.,Here’s how net collections changed over the last 12 complete months.
+119,Executive,13,Which month had the highest collections?,local or unused,group diagnostic,"Highest net collections · 2026-08 · ₹8,71,050.","Highest net collections · 2026-08 · ₹8,71,050."
+120,Executive,14,Show our top 3 cases by DPD,local or unused,group diagnostic,3 cases ranked by dpd.,3 cases ranked by dpd.
+122,Executive,16,and Mumbai?,local or unused,group diagnostic,I found 40 matching cases.,I found 40 matching cases.
+126,Manager,1,How big is my book?,local or unused,group diagnostic,"248 open cases, including 8 on hold.","248 open cases, including 8 on hold."
+127,Manager,1,Give me a quick morning briefing,local or unused,group diagnostic,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+128,Manager,1,Where should I focus my team today?,local or unused,group diagnostic,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+130,Manager,1,Which city has the highest collections last month?,local or unused,group diagnostic,"Bengaluru leads with ₹86,256.","Bengaluru leads with ₹86,256."
+131,Manager,1,Which city collected the least last month?,local or unused,group diagnostic,"Chennai has the lowest value at ₹44,776.","Chennai has the lowest value at ₹44,776."
+132,Manager,1,Who collected the most last month?,local or unused,group diagnostic,"Meera Nair leads with ₹95,994. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹95,994. Based on current case ownership, not individual credit for results."
+134,Manager,1,How many borrowers have broken at least two promises?,local or unused,local or unused,I can count loan cases. I can’t verify a distinct borrower count for this question.,I can count loan cases. I can’t verify a distinct borrower count for this question.
+136,Manager,1,Which cases are more than 120 days late?,live individual,group diagnostic,0 matching cases.,0 matching cases.
+139,Manager,1,Give me a chart of income by city,live individual,local or unused,"What should I measure? Try net collections, outstanding, case count or broken promises.","What should I measure? Try net collections, outstanding, case count or broken promises."
+140,Manager,1,Can you predict next month's collections?,local or unused,local or unused,"I can report recorded collections, but I don’t have a verified forecast.","I can report recorded collections, but I don’t have a verified forecast."
+142,Manager,1,What is the average CIBIL score?,live individual,local or unused,CIBIL values aren’t available here. The case risk score is a different measure.,CIBIL values aren’t available here. The case risk score is a different measure.
+143,Manager,1,How many cases are in Pune and Mumbai combined?,local or unused,group diagnostic,104 matching cases.,104 matching cases.
+148,Field,1,Where should I go first?,local or unused,group diagnostic,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+152,Field,1,माझी किती प्रकरणे आहेत?,local or unused,group diagnostic,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+154,Field,1,How much is still outstanding on my accounts?,local or unused,group diagnostic,"All visible cases · Total outstanding is ₹6,42,000 across 11 cases.","All visible cases · Total outstanding is ₹6,42,000 across 11 cases."
+157,Field,1,Show my allocation history,local or unused,local or unused,I can’t retrieve an audit history here. Use Audit explorer if your role has access.,I can’t retrieve an audit history here. Use Audit explorer if your role has access.
+159,Telecaller,1,How many calls have I made today?,group diagnostic,local or unused,The case history doesn’t verify your personal activity. I can count recorded events on your assigned cases.,The case history doesn’t verify your personal activity. I can count recorded events on your assigned cases.
+161,Telecaller,1,Which of my promises are due tomorrow?,local or unused,group diagnostic,1 case with unresolved promises due 2026-12-22.,1 case with unresolved promises due 2026-12-22.
+167,Telecaller,1,Can you transfer my cases to another caller?,live individual,local or unused,I can’t switch to another person’s queue. Only cases within your access are available.,I can’t switch to another person’s queue. Only cases within your access are available.
+170,Executive,1,What was our best month?,local or unused,group diagnostic,"Highest net collections · 2026-08 · ₹8,71,050.","Highest net collections · 2026-08 · ₹8,71,050."
+173,Executive,1,How many unallocated cases do we have?,local or unused,group diagnostic,99 cases have no owner. 43 are ready for assignment.,99 cases have no owner. 43 are ready for assignment.
+174,Executive,1,Show me the highest risk accounts,local or unused,group diagnostic,5 cases ranked by score.,5 cases ranked by score.
+175,Executive,1,Tell me about my team,live individual,local or unused,I can’t verify active users or change roles in chat. Use People & roles if you have access.,I can’t verify active users or change roles in chat. Use People & roles if you have access.
+176,Executive,1,How many active users are there?,live individual,local or unused,I can’t verify active users or change roles in chat. Use People & roles if you have access.,I can’t verify active users or change roles in chat. Use People & roles if you have access.
+181,Executive,1,Compare our top two cities by outstanding,local or unused,group diagnostic,"Pune leads with ₹42,96,000.","Pune leads with ₹42,96,000."
+182,Manager,1,Show all cases in Mumbai,local or unused,group diagnostic,40 matching cases.,40 matching cases.
+184,Manager,3,How many of those are on hold?,local or unused,group diagnostic,1 matching case.,1 matching case.
+185,Manager,4,What is the total outstanding for these cases?,local or unused,group diagnostic,"Filtered selection · Total outstanding is ₹25,000 across 1 case.","Filtered selection · Total outstanding is ₹25,000 across 1 case."
+188,Manager,7,How about Delhi?,local or unused,group diagnostic,I found 56 matching cases.,I found 56 matching cases.
+190,Manager,9,Show me the top 2 by outstanding,local or unused,group diagnostic,2 cases ranked by outstanding balance.,2 cases ranked by outstanding balance.
+191,Manager,10,What is their total outstanding?,local or unused,group diagnostic,"Top 2 · over 60 dpd · Total outstanding is ₹2,27,000 across 2 cases.","Top 2 · over 60 dpd · Total outstanding is ₹2,27,000 across 2 cases."
+192,Manager,11,Show the lowest collecting city last month,local or unused,group diagnostic,"Chennai has the lowest value at ₹44,776.","Chennai has the lowest value at ₹44,776."
+193,Manager,12,Which city had the highest collections last month?,local or unused,group diagnostic,"Bengaluru leads with ₹86,256.","Bengaluru leads with ₹86,256."
+197,Manager,16,which one did better?,local or unused,group diagnostic,"Rahul Patil leads with ₹4,970. Based on current case ownership, not individual credit for results.","Rahul Patil leads with ₹4,970. Based on current case ownership, not individual credit for results."
+199,Manager,18,Show a chart of monthly collections,local or unused,group diagnostic,Here’s how net collections changed over the last 6 complete months.,Here’s how net collections changed over the last 6 complete months.
+200,Manager,19,Which month was the lowest?,local or unused,group diagnostic,"Lowest net collections · 2026-11 · ₹3,33,833.","Lowest net collections · 2026-11 · ₹3,33,833."
+201,Manager,20,What about the highest?,local or unused,group diagnostic,"Highest net collections · 2026-08 · ₹8,71,050.","Highest net collections · 2026-08 · ₹8,71,050."
+202,Manager,21,Compare Pune and Mumbai last month,local or unused,group diagnostic,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai."
+203,Manager,22,Now show last 6 months,local or unused,group diagnostic,"Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai.","Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai."
+204,Manager,23,Switch to weekly,live individual,group diagnostic,"Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai.","Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai."
+205,Manager,24,Which city led?,local or unused,group diagnostic,"Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai.","Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai."
+208,Field,2,Show only cases on hold,local or unused,group diagnostic,I found 0 matching cases.,I found 0 matching cases.
+209,Field,3,Can I visit those today?,local or unused,group diagnostic,"0 cases have no recorded hold, closure or call restriction. Check eligibility on the case before any contact.","0 cases have no recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+211,Field,5,Who has the largest arrears?,live individual,group diagnostic,"Highest arrears · ₹26,400.","Highest arrears · ₹26,400."
+212,Field,6,Show the most overdue loan,local or unused,group diagnostic,1 case ranked by dpd.,1 case ranked by dpd.
+213,Field,7,How many days late is that case?,local or unused,group diagnostic,KL-10548 · 105 days past due.,KL-10548 · 105 days past due.
+216,Field,10,Approve it,local or unused,local or unused,Use the review controls on the proposal to make a decision. Nothing was changed.,Use the review controls on the proposal to make a decision. Nothing was changed.
+217,Field,11,Show open cases,local or unused,group diagnostic,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+218,Field,12,Show my collections last month,local or unused,group diagnostic,"Net collections for Current scope came to ₹4,970.","Net collections for Current scope came to ₹4,970."
+223,Telecaller,1,Show me all open cases,local or unused,group diagnostic,"63 open cases, including 3 on hold.","63 open cases, including 3 on hold."
+224,Telecaller,2,How many are on hold?,group diagnostic,group diagnostic,3 matching cases.,3 matching cases.
+225,Telecaller,3,Only those with broken promises,local or unused,group diagnostic,I found 2 matching cases.,I found 2 matching cases.
+226,Telecaller,4,List cases with overdue follow-ups,local or unused,group diagnostic,"overdue follow-ups · 4 cases, excluding holds.","overdue follow-ups · 4 cases, excluding holds."
+230,Telecaller,8,Schedule callbacks for tomorrow at 15:30,local or unused,local or unused,5 callbacks to review. No contact will be made.,5 callbacks to review. No contact will be made.
+233,Telecaller,11,How many cases have no active promises?,group diagnostic,group diagnostic,43 matching cases.,43 matching cases.
+239,Executive,2,Show collections by city last month,local or unused,group diagnostic,"Bengaluru leads with ₹86,256.","Bengaluru leads with ₹86,256."
+240,Executive,3,Which city came last?,live individual,group diagnostic,"Chennai has the lowest value at ₹44,776.","Chennai has the lowest value at ₹44,776."
+241,Executive,4,What about the top city?,live individual,group diagnostic,"Bengaluru leads with ₹86,256.","Bengaluru leads with ₹86,256."
+242,Executive,5,Compare Bengaluru and Delhi last month,local or unused,group diagnostic,"Bengaluru led by ₹15,569. Net collections were ₹70,687 in Delhi and ₹86,256 in Bengaluru.","Bengaluru led by ₹15,569. Net collections were ₹70,687 in Delhi and ₹86,256 in Bengaluru."
+243,Executive,6,Now compare last 3 months,local or unused,group diagnostic,"Bengaluru led by ₹1,515. Net collections were ₹3,67,006 in Delhi and ₹3,68,521 in Bengaluru.","Bengaluru led by ₹1,515. Net collections were ₹3,67,006 in Delhi and ₹3,68,521 in Bengaluru."
+245,Executive,8,Show only NPA,local or unused,group diagnostic,"Bengaluru led by ₹5,743. Net collections were ₹6,239 in Delhi and ₹11,982 in Bengaluru.","Bengaluru led by ₹5,743. Net collections were ₹6,239 in Delhi and ₹11,982 in Bengaluru."
+247,Executive,10,What is the share of NPA cases?,local or unused,group diagnostic,36 of 248 cases are NPA (14.52%).,36 of 248 cases are NPA (14.52%).
+248,Executive,11,How many cases have a broken promise?,local or unused,group diagnostic,72 matching cases.,72 matching cases.
+249,Executive,12,Show all unresolved disputes,local or unused,group diagnostic,8 cases with a current dispute hold.,8 cases with a current dispute hold.
+250,Executive,13,Show payments made yesterday,local or unused,group diagnostic,"Net collections for Current scope came to ₹1,274.","Net collections for Current scope came to ₹1,274."
+251,Executive,14,Show the top 2 telecallers by outstanding,local or unused,group diagnostic,"Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results."
+252,Executive,15,What about field agents?,local or unused,group diagnostic,"Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results.","Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results."
+255,Manager,1,How is my queue looking?,local or unused,group diagnostic,"248 open cases, including 8 on hold.","248 open cases, including 8 on hold."
+256,Manager,1,Give me a breakdown of cases by product,live individual,group diagnostic,Two-wheeler leads with 67.,Two-wheeler leads with 67.
+259,Manager,1,Which city has the smallest case count?,live individual,group diagnostic,Mumbai has the lowest value at 40.,Mumbai has the lowest value at 40.
+261,Manager,1,What do we know about the cases with missing scores?,local or unused,group diagnostic,I found 0 matching cases.,I found 0 matching cases.
+267,Manager,1,What's the median outstanding per city?,live individual,group diagnostic,"Chennai leads with ₹82,000.","Chennai leads with ₹82,000."
+268,Manager,1,Can I get collections per case by city last month?,live individual,group diagnostic,"Bengaluru leads with ₹1,875.13.","Bengaluru leads with ₹1,875.13."
+269,Manager,1,What is the difference between October and November collections?,local or unused,group diagnostic,"Net collections fell by ₹2,34,483 from ₹5,68,316 in 2026-10 to ₹3,33,833 in 2026-11.","Net collections fell by ₹2,34,483 from ₹5,68,316 in 2026-10 to ₹3,33,833 in 2026-11."
+276,Field,1,What cases do I have pending?,local or unused,group diagnostic,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+278,Field,1,Are there any hardship cases?,group diagnostic,group diagnostic,0 cases with a current hardship hold.,0 cases with a current hardship hold.
+283,Field,1,Which clients missed their payments?,local or unused,local or unused,"Do you mean broken promises or no recorded payments? For missing payments, specify last month or a number of days.","Do you mean broken promises or no recorded payments? For missing payments, specify last month or a number of days."
+284,Field,1,What is the smallest outstanding balance?,live individual,group diagnostic,"Lowest outstanding · ₹9,000.","Lowest outstanding · ₹9,000."
+285,Field,1,Any promises expiring today?,group diagnostic,group diagnostic,0 cases with unresolved promises due 2026-12-21.,0 cases with unresolved promises due 2026-12-21.
+286,Field,1,Give me the breakdown by DPD band,live individual,group diagnostic,91+ DPD leads with 100.8.,91+ DPD leads with 100.8.
+287,Field,1,कितने केस खुले हैं?,local or unused,group diagnostic,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+288,Field,1,माझ्या प्रकरणांची एकूण थकबाकी किती?,live individual,group diagnostic,"Outstanding is ₹6,42,000.","Outstanding is ₹6,42,000."
+289,Field,1,Are any cases at risk of becoming NPA?,local or unused,group diagnostic,I found 2 matching cases.,I found 2 matching cases.
+290,Field,1,Which loans should I avoid contacting?,local or unused,group diagnostic,"0 cases have a recorded hold, closure or call restriction. Check eligibility on the case before any contact.","0 cases have a recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+291,Telecaller,1,Who needs a callback today?,local or unused,group diagnostic,"follow-ups today · 1 cases, excluding holds.","follow-ups today · 1 cases, excluding holds."
+292,Telecaller,1,What is left in my queue?,local or unused,group diagnostic,"63 open cases, including 3 on hold.","63 open cases, including 3 on hold."
+293,Telecaller,1,How are my collections doing this week?,local or unused,group diagnostic,"Net collections for Current scope came to ₹11,598.","Net collections for Current scope came to ₹11,598."
+295,Telecaller,1,What did I recover yesterday?,live individual,group diagnostic,Net collections for Current scope came to ₹638.,Net collections for Current scope came to ₹638.
+296,Telecaller,1,Which cases are already closed?,group diagnostic,group diagnostic,0 closed cases.,0 closed cases.
+297,Telecaller,1,Get me my cases that are not on hold,live individual,group diagnostic,60 matching cases.,60 matching cases.
+298,Telecaller,1,Can you help me record a call?,group diagnostic,local or unused,Open an assigned case to review its available actions and log the outcome.,Open an assigned case to review its available actions and log the outcome.
+300,Telecaller,1,How many cases have more than one broken promise?,local or unused,group diagnostic,2 matching cases.,2 matching cases.
+301,Telecaller,1,Which customers are on a hardship hold?,group diagnostic,group diagnostic,0 cases with a current hardship hold.,0 cases with a current hardship hold.
+303,Telecaller,1,Chart my outstanding by city,live individual,group diagnostic,"Mumbai leads with ₹11,58,000.","Mumbai leads with ₹11,58,000."
+306,Telecaller,1,मेरे कितने केस खुले हैं?,local or unused,group diagnostic,"63 open cases, including 3 on hold.","63 open cases, including 3 on hold."
+308,Executive,1,Which city had the biggest drop in collections?,local or unused,group diagnostic,"Chennai recorded the largest drop in net collections, ₹63,613.","Chennai recorded the largest drop in net collections, ₹63,613."
+311,Executive,1,What did we recover last week?,live individual,group diagnostic,"Net collections for Current scope came to ₹37,300.","Net collections for Current scope came to ₹37,300."
+312,Executive,1,How is the collection team doing?,local or unused,local or unused,"Which team measure should I compare — net collections, collections per case or promises kept?","Which team measure should I compare — net collections, collections per case or promises kept?"
+313,Executive,1,What is the average DPD in Pune?,local or unused,group diagnostic,Average DPD is 55.06.,Average DPD is 55.06.
+314,Executive,1,How much did we recover in the last 90 days?,live individual,group diagnostic,"Net collections for Current scope came to ₹11,49,367.","Net collections for Current scope came to ₹11,49,367."
+315,Executive,1,Which city has the most broken promises?,local or unused,group diagnostic,Mumbai leads with 23.,Mumbai leads with 23.
+320,Executive,1,Can I get an agent-wise view of arrears?,local or unused,group diagnostic,"Vikram Singh leads with ₹6,08,050. Based on current case ownership, not individual credit for results.","Vikram Singh leads with ₹6,08,050. Based on current case ownership, not individual credit for results."
+321,Executive,1,What's the count of cases by bucket?,live individual,group diagnostic,SMA-0 leads with 78.,SMA-0 leads with 78.
+323,Executive,1,Show a chart of monthly collections,local or unused,group diagnostic,Here’s how net collections changed over the last 6 complete months.,Here’s how net collections changed over the last 6 complete months.
+324,Telecaller,1,Which cases should I avoid contacting?,local or unused,group diagnostic,"3 cases have a recorded hold, closure or call restriction. Check eligibility on the case before any contact.","3 cases have a recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+326,Manager,2,Now compare those by agent instead,local or unused,group diagnostic,"Vikram Singh leads with ₹35,957. Based on current case ownership, not individual credit for results.","Vikram Singh leads with ₹35,957. Based on current case ownership, not individual credit for results."

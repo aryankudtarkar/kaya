@@ -1,0 +1,22 @@
+/* Shared palette. Status colours describe outcomes, never navigation. */
+:root {
+  --canvas: #f6f8fe;
+  --surface: #fff;
+  --ink: #101b34;
+  --muted: #51617b;
+  --action: #1557d6;
+  --action-hover: #1046b7;
+  --action-text: #1248ae;
+  --tint: #e8f0ff;
+  --wash: #f3f7ff;
+  --border: #dfe6f3;
+  --control: #8191ac;
+  --focus: #1657dc;
+  --danger: #a02733;
+  --warning: #854609;
+  --elevation: 0 1px 2px #0f307406, 0 6px 20px #143c8505;
+  --primary-shadow: inset 0 1px 0 #ffffff26, 0 2px 4px #1246ad18;
+  --feature-blue:
+    radial-gradient(ellipse 65% 120% at 98% 120%, #76b7ff70, transparent 85%),
+    linear-gradient(117deg, #1348bb, #1762e4);
+}

@@ -1,0 +1,409 @@
+.shell.chatting section {
+  padding-block: 0 20px;
+}
+.conversation {
+  max-width: 824px;
+  min-height: calc(100dvh - 94px);
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  container-type: inline-size;
+  overflow-wrap: anywhere;
+}
+.scopeBar {
+  padding: 18px 0;
+  border-bottom: 1px solid #eef0f6;
+}
+.welcome {
+  margin: auto 0 0;
+  text-align: center;
+  padding: 24px 0;
+}
+.welcome h1 {
+  font-size: clamp(24px, 4.3cqw, 34px);
+  font-weight: 580;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+.suggestions,
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.suggestions {
+  margin: 24px auto 0;
+}
+.suggestions button,
+.facts button,
+.draftCard {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 19px;
+  text-align: left;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  box-shadow: 0 2px 4px #15234a04;
+  font-weight: 530;
+}
+.suggestions button {
+  padding: 22px 32px 22px 20px;
+  line-height: 1.5;
+  font-size: 15px;
+}
+.suggestions button:hover,
+.facts button:hover,
+.facts button[aria-pressed="true"] {
+  background: var(--wash);
+  border-color: var(--action);
+}
+.suggestions button svg:first-child,
+.facts button svg:first-child,
+.speaker svg {
+  color: var(--action);
+}
+.suggestions button:nth-child(2) svg:first-child,
+.facts button:nth-child(2) svg:first-child {
+  color: var(--action);
+}
+.suggestions button:last-child svg:first-child,
+.facts button:last-child svg:first-child {
+  color: #2477c8;
+}
+.suggestions button svg:last-child,
+.facts button svg:last-child {
+  position: absolute;
+  right: 16px;
+  top: 19px;
+  color: #8892a5;
+}
+.composer {
+  margin-top: auto;
+  position: sticky;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  background: white;
+  border: 1px solid #cfd2e0;
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow:
+    0 8px 28px #1625490e,
+    0 18px 0 3px white;
+  z-index: 2;
+}
+.composer:focus-within {
+  border-color: var(--focus);
+}
+.conversation .composer textarea {
+  width: 100%;
+  border: none;
+  outline: 0;
+  resize: none;
+  padding: 0;
+  font-size: 16px;
+  background: transparent;
+}
+.composer .primary {
+  padding: 10px;
+  border-radius: 50%;
+}
+.composer .primary:disabled {
+  background: var(--tint);
+  color: #525f7c;
+  opacity: 1;
+}
+.turn,
+.answerBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.turn {
+  scroll-margin-top: 86px;
+  padding-bottom: 18px;
+}
+.question {
+  align-self: flex-end;
+  max-width: 90%;
+  background: #f1f1f8;
+  border-radius: 18px 18px 4px 18px;
+  padding: 13px 18px;
+  font-size: 15px;
+  white-space: pre-wrap;
+}
+.speaker {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 650;
+}
+.speaker small {
+  margin-left: auto;
+  text-align: right;
+}
+.answerBlock h2 {
+  font-size: 20px;
+  letter-spacing: -0.55px;
+  font-weight: 610;
+}
+.answerBlock p,
+.turn p {
+  line-height: 1.6;
+  color: #515c72;
+}
+.answerBlock h2 + p {
+  margin-top: -9px;
+}
+.evidence {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  container-type: inline-size;
+}
+.proof,
+.decision,
+.monthRow {
+  width: 100%;
+  text-align: left;
+  line-height: 1.5;
+  padding: 15px;
+  border-bottom: 1px solid #edf0f6;
+  font-size: 13px;
+}
+.proof {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.55fr 17px;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.proof:hover,
+.decision:hover,
+.monthRow:hover {
+  background: var(--tint);
+}
+.proof small,
+.decision small {
+  margin-top: 3px;
+  color: #63708a;
+}
+.evidence > .row {
+  padding: 10px 15px;
+}
+.facts button {
+  gap: 8px;
+  color: #556078;
+  font-size: 13px;
+}
+.facts strong {
+  color: var(--ink);
+  font-size: clamp(20px, 2vw, 29px);
+  letter-spacing: -0.04em;
+  font-weight: 610;
+  overflow-wrap: anywhere;
+}
+.overview {
+  gap: 24px;
+  max-width: 1250px;
+  margin: auto;
+}
+.decisionGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.wideChart {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: stretch;
+}
+.decisionGrid article > small {
+  letter-spacing: 1px;
+  font-size: 11px;
+  margin-bottom: 14px;
+}
+.decisionGrid article > .row {
+  margin-bottom: 10px;
+}
+.decision {
+  padding: 16px 0;
+  gap: 12px;
+}
+.decision > span {
+  background: var(--tint);
+  color: var(--action);
+  border-radius: 10px;
+  min-width: 36px;
+  text-align: center;
+  padding: 8px 4px;
+  font-weight: 600;
+}
+.decision > div {
+  flex: 1;
+}
+.period {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 3px;
+  background: white;
+}
+.period button {
+  padding: 7px 12px;
+  border-radius: 7px;
+  color: #566077;
+  font-size: 12px;
+  font-weight: 600;
+}
+.period button[aria-pressed="true"] {
+  background: var(--tint);
+  color: var(--action);
+}
+.curve {
+  position: relative;
+  height: 190px;
+  display: flex;
+  margin-bottom: 24px;
+}
+.curve button {
+  flex: 1;
+  position: relative;
+  justify-content: center;
+  color: #63718a;
+  font-size: 12px;
+}
+.curve button span {
+  position: absolute;
+  top: 100%;
+}
+.receiptList {
+  max-height: 260px;
+  overflow: auto;
+  line-height: 2;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.receiptList > .row:first-child {
+  position: sticky;
+  top: 0;
+  background: white;
+}
+.consult .conversation {
+  min-height: calc(100dvh - 100px);
+}
+@media (max-width: 1190px) {
+  .decisionGrid {
+    grid-template-columns: 1fr;
+  }
+}
+@container (max-width:580px) {
+  .suggestions,
+  .facts {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .suggestions button,
+  .facts button {
+    flex-direction: row;
+    padding: 14px 32px 14px 12px;
+    align-items: center;
+    font-size: 14px;
+  }
+  .facts strong {
+    margin-left: auto;
+    font-size: 17px;
+  }
+  .proof {
+    grid-template-columns: 1fr 1fr 15px;
+    padding: 12px;
+    gap: 8px;
+  }
+  .proof span:nth-child(3) {
+    grid-row: 2;
+    grid-column: 1/4;
+  }
+  .speaker small {
+    font-size: 11px;
+  }
+  .welcome {
+    padding: 0;
+  }
+  .suggestions {
+    margin-top: 20px;
+  }
+  .monthRow {
+    padding: 10px 0;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 700px) {
+  .overview > .facts {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .overview > .facts button {
+    flex-direction: row;
+    align-items: center;
+    padding: 15px 34px 15px 12px;
+  }
+  .overview > .facts strong {
+    margin-left: auto;
+    font-size: 18px;
+  }
+  .decision {
+    gap: 7px;
+  }
+  .overview {
+    gap: 16px;
+  }
+  .conversation {
+    gap: 15px;
+  }
+  .scopeBar {
+    padding: 12px 0;
+  }
+  .composer {
+    padding: 12px;
+  }
+  .composer button {
+    min-height: 40px;
+  }
+  .shell.consult .drawer {
+    width: 100vw;
+  }
+}
+
+.speaker {
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
+.speaker small {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.shell nav .section {
+  margin-top: 14px;
+}
+.shell .conversation .speaker small {
+  color: #646d81;
+}
+.shell .conversation .scopeBar small {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 700px) {
+  .composer {
+    bottom: max(10px, env(safe-area-inset-bottom));
+  }
+}
+.shell.chatting section:has(.welcome) {
+  background: radial-gradient(
+    ellipse 49% 39% at 50% 46%,
+    #dbeaff99,
+    transparent
+  );
+}

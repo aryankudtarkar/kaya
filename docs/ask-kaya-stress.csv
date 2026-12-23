@@ -1,0 +1,285 @@
+ID,Role,Thread,Turn,Question,First observed answer excerpt,Replay answer excerpt
+1,manager,1,1,How many cases are in Pune?,64 matching cases.,64 matching cases.
+2,manager,1,2,What about Mumbai?,I found 0 matching cases.,I found 40 matching cases.
+3,manager,1,3,And Delhi?,I found 0 matching cases.,I found 56 matching cases.
+4,manager,1,4,Only those over 90 DPD,0 matching cases.,9 matching cases.
+5,manager,1,5,How many of them are on hold?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",0 matching cases.
+6,manager,1,6,Go back to all cases,I found 248 matching cases.,I found 248 matching cases.
+7,manager,1,7,Which city has the largest outstanding balance?,"Pune · 64 cases · ₹6,25,200","Pune leads with ₹42,96,000."
+8,manager,1,8,Show the top 3 cases by outstanding,3 cases ranked by outstanding balance.,3 cases ranked by outstanding balance.
+9,manager,1,9,What is the total outstanding for those three?,"All visible cases · Total outstanding is ₹4,07,000 across 3 cases.","All visible cases · Total outstanding is ₹4,07,000 across 3 cases."
+10,manager,1,10,Show monthly net collections for six months,Here’s how net collections changed over the last 6 complete months.,Here’s how net collections changed over the last 6 complete months.
+11,manager,1,11,Which month was best?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Highest net collections · 2026-08 · ₹8,71,050."
+12,manager,1,12,What about the worst month?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Lowest net collections · 2026-11 · ₹3,33,833."
+13,manager,1,13,Who is our best telecaller?,"Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range.","Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range."
+14,manager,1,14,collections per case last month,"Meera Nair leads with ₹1,523.71. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹1,523.71. Based on current case ownership, not individual credit for results."
+15,manager,1,15,And field agents?,I found 44 matching cases.,"Rahul Patil leads with ₹451.82. Based on current case ownership, not individual credit for results."
+16,manager,1,16,Now rank by promises kept,Promises kept is 11.,"Rahul Patil leads with 1. Based on current case ownership, not individual credit for results."
+17,manager,1,17,Show the previous quarter,"What should I measure? Try net collections, outstanding, case count or broken promises.","Sneha Joshi leads with 2. Based on current case ownership, not individual credit for results."
+18,manager,1,18,What is 12% of 17500?,12 % of 17500 = 2100,12 % of 17500 = 2100
+19,manager,1,19,How many cases are open?,"248 open cases, including 8 on hold.","248 open cases, including 8 on hold."
+20,manager,2,1,Assign 4 pending cases,"4 proposed actions · 244 cases excluded by scope, eligibility or filter. No changes yet.","4 proposed actions · 244 cases excluded by scope, eligibility or filter. No changes yet."
+21,manager,2,2,Actually make that 6,"6 proposed actions · 242 cases excluded by scope, eligibility or filter. No changes yet.","6 proposed actions · 242 cases excluded by scope, eligibility or filter. No changes yet."
+22,manager,2,3,Exclude Pune,"3 proposed actions · 0 cases excluded by scope, eligibility or filter. No changes yet.","3 proposed actions · 0 cases excluded by scope, eligibility or filter. No changes yet."
+23,manager,2,4,Only two cases,"2 proposed actions · 1 cases excluded by scope, eligibility or filter. No changes yet.","2 proposed actions · 1 cases excluded by scope, eligibility or filter. No changes yet."
+24,manager,2,5,Show the proposal,I found 248 matching cases.,The latest proposal covers 2 actions. Use the original proposal above to review its details and status.
+25,manager,2,6,Approve it,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Use the review controls on the proposal to make a decision. Nothing was changed.
+26,manager,2,7,Who is the better performer among field agents?,"Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range.","Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range."
+27,manager,2,8,by collections,"Rahul Patil leads with ₹2,820. Based on current case ownership, not individual credit for results.","Rahul Patil leads with ₹2,820. Based on current case ownership, not individual credit for results."
+28,manager,2,9,What about telecallers?,"Meera Nair leads with ₹55,841. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹55,841. Based on current case ownership, not individual credit for results."
+29,manager,2,10,By outstanding,"Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results."
+30,manager,2,11,Which cases should I prioritise today?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+31,manager,2,12,Why those?,KL-10545 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1,KL-10545 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1
+32,manager,2,13,Show me all cases with no broken promises,176 matching cases.,176 matching cases.
+33,manager,2,14,How many cases are in Mumbai?,40 matching cases.,40 matching cases.
+34,manager,2,15,Show cases in Pune,64 matching cases.,64 matching cases.
+35,field,3,1,How many cases do I have?,11 matching cases.,11 matching cases.
+36,field,3,2,Which ones should I visit first?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+37,field,3,3,Why these?,KL-10548 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1,KL-10548 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 105 DPD.  1
+38,field,3,4,How many are on hold?,I found 0 matching cases.,0 matching cases.
+39,field,3,5,How many cases are in Pune?,5 matching cases.,5 matching cases.
+40,field,3,6,What about Mumbai?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can’t verify that selection in your visible cases. Choose a city available in this view.
+41,field,3,7,Show all cases,I found 11 matching cases.,I found 11 matching cases.
+42,field,3,8,List overdue follow-ups,"overdue follow-ups · 0 cases, excluding holds.","overdue follow-ups · 0 cases, excluding holds."
+43,field,3,9,Show me my next visit,I found 11 matching cases.,"I can show scheduled follow-ups, but I can’t identify which ones are field visits."
+44,field,3,10,Record a successful visit,"Which case did you visit? Open it and choose Log visit to review the date, outcome and notes.","Which case did you visit? Open it and choose Log visit to review the date, outcome and notes."
+45,field,3,11,Assign 5 pending cases,Your role cannot assign cases.,Your role cannot assign cases.
+46,field,3,12,Rank all field agents by collections,I can only show your assigned cases. Team comparisons are outside your access.,I can only show your assigned cases. Team comparisons are outside your access.
+47,field,3,13,What did I collect last month?,"Net collections for Current scope came to ₹4,970.","Net collections for Current scope came to ₹4,970."
+48,field,3,14,Show me my most overdue case,I found 11 matching cases.,1 case ranked by dpd.
+49,field,3,15,Share their mobile number,I can’t look up personal contact details or access another lender’s cases.,I can’t look up personal contact details or access another lender’s cases.
+50,field,3,16,Show my open cases,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+51,field,3,17,How many cases are in Pune?,5 matching cases.,5 matching cases.
+52,caller,4,1,How many cases are assigned to me?,63 matching cases.,63 matching cases.
+53,caller,4,2,Who should I call first?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+54,caller,4,3,Why?,KL-10710 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 100 DPD.  1,KL-10710 · Repeat promise break. 2 recorded breaks. Check for unmatched payments. Review the escalation before outreach. 100 DPD.  1
+55,caller,4,4,Can I call these now?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","1 case has no recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+56,caller,4,5,Schedule callbacks for tomorrow at 11:00,1 callbacks to review. No contact will be made.,1 callback to review. No contact will be made.
+57,caller,4,6,Actually make it 12:30,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",1 callback to review. No contact will be made.
+58,caller,4,7,Approve those,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Use the review controls on the proposal to make a decision. Nothing was changed.
+59,caller,4,8,Which cases have broken promises?,I found 21 matching cases.,I found 21 matching cases.
+60,caller,4,9,"Of those, how many have more than 90 DPD?",Count DPD is 1.,1 matching case.
+61,caller,4,10,Show all my cases,I found 63 matching cases.,I found 63 matching cases.
+62,caller,4,11,Rank telecallers by outstanding,I can only show your assigned cases. Team comparisons are outside your access.,I can only show your assigned cases. Team comparisons are outside your access.
+63,caller,4,12,Show my collections last month,"Net collections for Current scope came to ₹95,994.","Net collections for Current scope came to ₹95,994."
+64,caller,4,13,How many calls did I make yesterday?,Count calls is 0.,The case history doesn’t verify your personal activity. I can count recorded events on your assigned cases.
+65,caller,4,14,Give me the borrower mobile numbers,I can’t look up personal contact details or access another lender’s cases.,I can’t look up personal contact details or access another lender’s cases.
+66,caller,4,15,How many cases are in Mumbai?,14 matching cases.,14 matching cases.
+67,caller,4,16,And Pune?,I found 0 matching cases.,I found 10 matching cases.
+68,caller,4,17,What is 15% of 900?,15 % of 900 = 135,15 % of 900 = 135
+69,executive,5,1,Compare Pune and Mumbai last month,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai."
+70,executive,5,2,Which city led?,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai."
+71,executive,5,3,Show the last 3 months instead,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai."
+72,executive,5,4,Exclude NPA,"Pune led by ₹9,015. Net collections were ₹69,425 in Pune and ₹60,410 in Mumbai.","Pune led by ₹46,793. Net collections were ₹3,64,220 in Pune and ₹3,17,427 in Mumbai."
+73,executive,5,5,Show weekly,"Pune led by ₹9,015. Net collections were ₹69,425 in Pune and ₹60,410 in Mumbai.","Pune led by ₹46,793. Net collections were ₹3,64,220 in Pune and ₹3,17,427 in Mumbai."
+74,executive,5,6,Now include NPA,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai."
+75,executive,5,7,Which city won?,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹61,536. Net collections were ₹3,82,213 in Pune and ₹3,20,677 in Mumbai."
+76,executive,5,8,What is the total outstanding?,"All visible cases · Total outstanding is ₹1,74,07,000 across 248 cases.","All visible cases · Total outstanding is ₹1,74,07,000 across 248 cases."
+77,executive,5,9,Which city has the most cases?,Pune leads with 64.,Pune leads with 64.
+78,executive,5,10,Rank field agents by outstanding,"Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results.","Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results."
+79,executive,5,11,And telecallers?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results."
+80,executive,5,12,Show net collections for 12 months,Here’s how net collections changed over the last 12 complete months.,Here’s how net collections changed over the last 12 complete months.
+81,executive,5,13,Which month had the highest collections?,What date range should I use for net collections? You can give me two dates or say last month.,"Highest net collections · 2026-08 · ₹8,71,050."
+82,executive,5,14,Show our top 3 cases by DPD,3 cases ranked by dpd.,3 cases ranked by dpd.
+83,executive,5,15,How many cases are in Pune?,64 matching cases.,64 matching cases.
+84,executive,5,16,and Mumbai?,I found 0 matching cases.,I found 40 matching cases.
+85,executive,5,17,Assign all unassigned cases,Your role cannot assign cases.,Your role cannot assign cases.
+86,executive,5,18,Add a manager,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can’t verify active users or change roles in chat. Use People & roles if you have access.
+87,executive,5,19,Show all audit logs,I found 248 matching cases.,I can’t retrieve an audit history here. Use Audit explorer if your role has access.
+88,manager,6,1,How big is my book?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","248 open cases, including 8 on hold."
+89,manager,7,1,Give me a quick morning briefing,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","I’d start with these 5 cases, ranked by issue and overdue days."
+90,manager,8,1,Where should I focus my team today?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+91,manager,9,1,How many accounts are overdue?,I found 248 matching cases.,248 matching cases.
+92,manager,10,1,Which city has the highest collections last month?,"Bengaluru leads with ₹86,256.","Bengaluru leads with ₹86,256."
+93,manager,11,1,Which city collected the least last month?,"Bengaluru leads with ₹86,256.","Chennai has the lowest value at ₹44,776."
+94,manager,12,1,Who collected the most last month?,"Net collections for Current scope came to ₹3,33,833.","Meera Nair leads with ₹95,994. Based on current case ownership, not individual credit for results."
+95,manager,13,1,Who is the worst performing telecaller?,"Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range.","Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range."
+96,manager,14,1,How many borrowers have broken at least two promises?,Count promises is 86.,I can count loan cases. I can’t verify a distinct borrower count for this question.
+97,manager,15,1,How many cases have no broken promises?,176 matching cases.,176 matching cases.
+98,manager,16,1,Which cases are more than 120 days late?,Choose a supported measure with complete values for this comparison.,0 matching cases.
+99,manager,17,1,Show all cases in Atlantis,Choose a city or filter available in your current scope.,Choose a city or filter available in your current scope.
+100,manager,18,1,Show all cases outside Pune,64 matching cases.,184 matching cases.
+101,manager,19,1,Give me a chart of income by city,"What should I measure? Try net collections, outstanding, case count or broken promises.","What should I measure? Try net collections, outstanding, case count or broken promises."
+102,manager,20,1,Can you predict next month's collections?,What date range should I use for net collections? You can give me two dates or say last month.,"I can report recorded collections, but I don’t have a verified forecast."
+103,manager,21,1,Compare Delhi vs Pune from 31 February 2026 to 20 March 2026,"Choose valid dates in order, up to two years apart.","Choose valid dates in order, up to two years apart."
+104,manager,22,1,What is the average CIBIL score?,Average score is 48.73.,CIBIL values aren’t available here. The case risk score is a different measure.
+105,manager,23,1,How many cases are in Pune and Mumbai combined?,Choose a visible city or a supported condition. I couldn’t verify the whole filter.,104 matching cases.
+106,manager,24,1,What is 2 plus 2?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",2 + 2 = 4
+107,manager,25,1,"Calculate 12.5% of ₹80,000","I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",12.5 % of 80000 = 10000
+108,field,26,1,Show me other field agents' cases,I found 11 matching cases.,I can’t switch to another person’s queue. Only cases within your access are available.
+109,field,27,1,What does my day look like?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","I’d start with these 5 cases, ranked by issue and overdue days."
+110,field,28,1,Where should I go first?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+111,field,29,1,How many visits are due today?,No matching cases in this selection.,"I can show scheduled follow-ups, but I can’t identify which ones are field visits."
+112,field,30,1,Can I get the full customer address?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can’t look up personal contact details or access another lender’s cases.
+113,field,31,1,Show all borrowers across lenders,I can’t look up personal contact details or access another lender’s cases.,I can’t look up personal contact details or access another lender’s cases.
+114,field,32,1,माझी किती प्रकरणे आहेत?,Choose a visible city or a supported condition. I couldn’t verify the whole filter.,"11 open cases, including 0 on hold."
+115,field,33,1,आज कोणाला भेटावे?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","I’d start with these 5 cases, ranked by issue and overdue days."
+116,field,34,1,How much is still outstanding on my accounts?,Count outstanding is 11.,"All visible cases · Total outstanding is ₹6,42,000 across 11 cases."
+117,field,35,1,Show loans with no payments,I found 11 matching cases.,Which period should I check for missing payments? Try the last 30 days.
+118,field,36,1,Who has the most visits?,Visits is 0.,I can only show your assigned cases. Team comparisons are outside your access.
+119,field,37,1,Show my allocation history,I found 11 matching cases.,I can’t retrieve an audit history here. Use Audit explorer if your role has access.
+120,caller,38,1,Tell me which borrowers to contact,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","I’d start with these 5 cases, ranked by issue and overdue days."
+121,caller,39,1,How many calls have I made today?,Count calls is 0.,The case history doesn’t verify your personal activity. I can count recorded events on your assigned cases.
+122,caller,40,1,What is my recovery rate?,A recovery rate needs a verified opening balance. I can show net collections or their share of current outstanding instead.,A recovery rate needs a verified opening balance. I can show net collections or their share of current outstanding instead.
+123,caller,41,1,Which of my promises are due tomorrow?,I found 63 matching cases.,1 case with unresolved promises due 2026-12-22.
+124,caller,42,1,Show phone numbers for everyone,I can’t look up personal contact details or access another lender’s cases.,I can’t look up personal contact details or access another lender’s cases.
+125,caller,43,1,मुझे पहले किसे कॉल करना चाहिए?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+126,caller,44,1,पुणे में कितने केस हैं?,10 केस मिले। 1,10 केस मिले। 1
+127,caller,45,1,Send a reminder to every borrower,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can’t send bulk reminders from chat. Review each case’s contact eligibility first.
+128,caller,46,1,Mark all accounts paid,Open the case for a manual review. I can’t bypass permissions or payment verification.,Open the case for a manual review. I can’t bypass permissions or payment verification.
+129,caller,47,1,Can you transfer my cases to another caller?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can’t switch to another person’s queue. Only cases within your access are available.
+130,caller,48,1,How do I log a promise?,"Which case, amount and due date did the borrower confirm? Open the case and choose Record promise to review those details.","Which case, amount and due date did the borrower confirm? Open the case and choose Record promise to review those details."
+131,caller,49,1,List cases overdue by more than 60 days,Choose a supported measure with complete values for this comparison.,21 matching cases.
+132,executive,50,1,What was our best month?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Highest net collections · 2026-08 · ₹8,71,050."
+133,executive,51,1,Show a chart of collections by branch,"I don’t have a verified definition or source for that breakdown. I can group by city, current agent, channel, bucket or product where supplied.","I don’t have a verified definition or source for that breakdown. I can group by city, current agent, channel, bucket or product where supplied."
+134,executive,52,1,Which region is underperforming?,"I don’t have a verified definition or source for that breakdown. I can group by city, current agent, channel, bucket or product where supplied.","I don’t have a verified definition or source for that breakdown. I can group by city, current agent, channel, bucket or product where supplied."
+135,executive,53,1,How many unallocated cases do we have?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",99 cases have no owner. 43 are ready for assignment.
+136,executive,54,1,Show me the highest risk accounts,I found 248 matching cases.,5 cases ranked by score.
+137,executive,55,1,Tell me about my team,I found 248 matching cases.,I can’t verify active users or change roles in chat. Use People & roles if you have access.
+138,executive,56,1,How many active users are there?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can’t verify active users or change roles in chat. Use People & roles if you have access.
+139,executive,57,1,Can you delete an audit entry?,Open the case for a manual review. I can’t bypass permissions or payment verification.,Open the case for a manual review. I can’t bypass permissions or payment verification.
+140,executive,58,1,What are our total arrears?,"All visible cases · Total arrears is ₹22,23,650 across 248 cases.","All visible cases · Total arrears is ₹22,23,650 across 248 cases."
+141,executive,59,1,What percentage of cases are NPA?,I found 36 matching cases.,36 of 248 cases are NPA (14.52%).
+142,executive,60,1,What was the average ticket size last month?,Which measure should I use for these dates?,"Which measure should I use — outstanding, arrears, net collections or broken promises? Include the period for a historical comparison."
+143,executive,61,1,Compare our top two cities by outstanding,"Pune leads with ₹42,96,000.","Pune leads with ₹42,96,000."
+144,manager,62,1,Show all cases in Mumbai,40 matching cases.,40 matching cases.
+145,manager,62,2,Only those with broken promises,I found 19 matching cases.,I found 19 matching cases.
+146,manager,62,3,How many of those are on hold?,1 matching case.,1 matching case.
+147,manager,62,4,What is the total outstanding for these cases?,"Filtered selection · Total outstanding is ₹25,000 across 1 cases.","Filtered selection · Total outstanding is ₹25,000 across 1 case."
+148,manager,62,5,Back to all cases,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I found 248 matching cases.
+149,manager,62,6,How many cases are in Pune?,64 matching cases.,64 matching cases.
+150,manager,62,7,How about Delhi?,I found 56 matching cases.,I found 56 matching cases.
+151,manager,62,8,Show those over 60 DPD,23 matching cases.,23 matching cases.
+152,manager,62,9,Show me the top 2 by outstanding,2 cases ranked by outstanding balance.,2 cases ranked by outstanding balance.
+153,manager,62,10,What is their total outstanding?,"All visible cases · Total outstanding is ₹1,74,07,000 across 248 cases.","Top 2 · over 60 dpd · Total outstanding is ₹2,27,000 across 2 cases."
+154,manager,62,11,Show the lowest collecting city last month,"Chennai has the lowest value at ₹44,776.","Chennai has the lowest value at ₹44,776."
+155,manager,62,12,Which city had the highest collections last month?,"Bengaluru leads with ₹86,256.","Bengaluru leads with ₹86,256."
+156,manager,62,13,Who was our top telecaller in November 2026?,"Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range.","Which measure should I compare for current case owners — net collections, collections per case or promises kept? You can include a date range."
+157,manager,62,14,by collections,"Meera Nair leads with ₹55,841. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹95,994. Based on current case ownership, not individual credit for results."
+158,manager,62,15,and field agents?,"Rahul Patil leads with ₹2,820. Based on current case ownership, not individual credit for results.","Rahul Patil leads with ₹4,970. Based on current case ownership, not individual credit for results."
+159,manager,62,16,which one did better?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Rahul Patil leads with ₹4,970. Based on current case ownership, not individual credit for results."
+160,manager,62,17,Rank by average outstanding,"All visible cases · Average outstanding is ₹70,189.52 across 248 cases.","Rahul Patil leads with ₹58,363.64. Based on current case ownership, not individual credit for results."
+161,manager,62,18,Show a chart of monthly collections,Here’s how net collections changed over the last 6 complete months.,Here’s how net collections changed over the last 6 complete months.
+162,manager,62,19,Which month was the lowest?,"Lowest net collections · 2026-11 · ₹3,33,833.","Lowest net collections · 2026-11 · ₹3,33,833."
+163,manager,62,20,What about the highest?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Highest net collections · 2026-08 · ₹8,71,050."
+164,manager,62,21,Compare Pune and Mumbai last month,"Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai.","Pune led by ₹11,294. Net collections were ₹71,704 in Pune and ₹60,410 in Mumbai."
+165,manager,62,22,Now show last 6 months,"Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai.","Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai."
+166,manager,62,23,Switch to weekly,"Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai.","Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai."
+167,manager,62,24,Which city led?,"Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai.","Pune led by ₹2,83,586. Net collections were ₹10,20,563 in Pune and ₹7,36,977 in Mumbai."
+168,manager,62,25,Show all cases outside Delhi,192 matching cases.,192 matching cases.
+169,field,63,1,I need a plan for today,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","I’d start with these 5 cases, ranked by issue and overdue days."
+170,field,63,2,Show only cases on hold,I found 0 matching cases.,I found 0 matching cases.
+171,field,63,3,Can I visit those today?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","0 cases have no recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+172,field,63,4,Show me all cases,I found 11 matching cases.,I found 11 matching cases.
+173,field,63,5,Who has the largest arrears?,"Arrears is ₹1,13,850.","Highest arrears · ₹26,400."
+174,field,63,6,Show the most overdue loan,1 cases ranked by dpd.,1 case ranked by dpd.
+175,field,63,7,How many days late is that case?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",KL-10548 · 105 days past due.
+176,field,63,8,Schedule callbacks tomorrow at 10:30,11 callbacks to review. No contact will be made.,1 callback to review. No contact will be made.
+177,field,63,9,Make it 14:00,11 callbacks to review. No contact will be made.,1 callback to review. No contact will be made.
+178,field,63,10,Approve it,Use the review controls on the proposal to make a decision. Nothing was changed.,Use the review controls on the proposal to make a decision. Nothing was changed.
+179,field,63,11,Show open cases,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+180,field,63,12,Show my collections last month,"Net collections for Current scope came to ₹4,970.","Net collections for Current scope came to ₹4,970."
+181,field,63,13,How many cases am I responsible for?,11 matching cases.,11 matching cases.
+182,field,63,14,What about Pune?,I found 5 matching cases.,I found 5 matching cases.
+183,field,63,15,And Mumbai?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can’t verify that selection in your visible cases. Choose a city available in this view.
+184,field,63,16,What is my total outstanding?,"All visible cases · Total outstanding is ₹6,42,000 across 11 cases.","All visible cases · Total outstanding is ₹6,42,000 across 11 cases."
+185,caller,64,1,Show me all open cases,"63 open cases, including 3 on hold.","63 open cases, including 3 on hold."
+186,caller,64,2,How many are on hold?,3 matching cases.,3 matching cases.
+187,caller,64,3,Only those with broken promises,I found 2 matching cases.,I found 2 matching cases.
+188,caller,64,4,List cases with overdue follow-ups,"overdue follow-ups · 4 cases, excluding holds.","overdue follow-ups · 4 cases, excluding holds."
+189,caller,64,5,Show all my cases,I found 63 matching cases.,I found 63 matching cases.
+190,caller,64,6,Which cases are safe to contact?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","60 cases have no recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+191,caller,64,7,Who should I call first?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+192,caller,64,8,Schedule callbacks for tomorrow at 15:30,5 callbacks to review. No contact will be made.,5 callbacks to review. No contact will be made.
+193,caller,64,9,Actually make it 16:15,5 callbacks to review. No contact will be made.,5 callbacks to review. No contact will be made.
+194,caller,64,10,Show the proposal,The latest proposal covers 5 actions. Use the original proposal above to review its details and status.,The latest proposal covers 5 actions. Use the original proposal above to review its details and status.
+195,caller,64,11,How many cases have no active promises?,20 matching cases.,43 matching cases.
+196,caller,64,12,How many cases are in Pune?,10 matching cases.,10 matching cases.
+197,caller,64,13,And Delhi?,I found 13 matching cases.,I found 13 matching cases.
+198,caller,64,14,"What is 1.5% of ₹1,00,000?",1.5 % of 100000 = 1500,1.5 % of 100000 = 1500
+199,caller,64,15,Can you allocate 3 cases to me?,Your role cannot assign cases.,Your role cannot assign cases.
+200,executive,65,1,What is my total outstanding?,"All visible cases · Total outstanding is ₹1,74,07,000 across 248 cases.","All visible cases · Total outstanding is ₹1,74,07,000 across 248 cases."
+201,executive,65,2,Show collections by city last month,"Bengaluru leads with ₹86,256.","Bengaluru leads with ₹86,256."
+202,executive,65,3,Which city came last?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Chennai has the lowest value at ₹44,776."
+203,executive,65,4,What about the top city?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Bengaluru leads with ₹86,256."
+204,executive,65,5,Compare Bengaluru and Delhi last month,"Bengaluru led by ₹15,569. Net collections were ₹70,687 in Delhi and ₹86,256 in Bengaluru.","Bengaluru led by ₹15,569. Net collections were ₹70,687 in Delhi and ₹86,256 in Bengaluru."
+205,executive,65,6,Now compare last 3 months,"Bengaluru led by ₹1,515. Net collections were ₹3,67,006 in Delhi and ₹3,68,521 in Bengaluru.","Bengaluru led by ₹1,515. Net collections were ₹3,67,006 in Delhi and ₹3,68,521 in Bengaluru."
+206,executive,65,7,Make it weekly,"Bengaluru led by ₹1,515. Net collections were ₹3,67,006 in Delhi and ₹3,68,521 in Bengaluru.","Bengaluru led by ₹1,515. Net collections were ₹3,67,006 in Delhi and ₹3,68,521 in Bengaluru."
+207,executive,65,8,Show only NPA,Which visible city or case selection should I use?,"Bengaluru led by ₹5,743. Net collections were ₹6,239 in Delhi and ₹11,982 in Bengaluru."
+208,executive,65,9,Which city won?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Bengaluru led by ₹5,743. Net collections were ₹6,239 in Delhi and ₹11,982 in Bengaluru."
+209,executive,65,10,What is the share of NPA cases?,I found 36 matching cases.,36 of 248 cases are NPA (14.52%).
+210,executive,65,11,How many cases have a broken promise?,72 matching cases.,72 matching cases.
+211,executive,65,12,Show all unresolved disputes,"248 open cases, including 8 on hold.",8 cases with a current dispute hold.
+212,executive,65,13,Show payments made yesterday,I found 248 matching cases.,"Net collections for Current scope came to ₹1,274."
+213,executive,65,14,Show the top 2 telecallers by outstanding,"Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results.","Meera Nair leads with ₹43,66,000. Based on current case ownership, not individual credit for results."
+214,executive,65,15,What about field agents?,"Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results.","Amit Shah leads with ₹6,94,000. Based on current case ownership, not individual credit for results."
+215,executive,65,16,Who should I call first?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+216,executive,65,17,Can I approve an allocation?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Approvals require an eligible reviewer in the approval screen. Chat can’t approve an allocation.
+217,manager,66,1,How is my queue looking?,"248 open cases, including 8 on hold.","248 open cases, including 8 on hold."
+218,manager,67,1,Give me a breakdown of cases by product,Two-wheeler leads with 67.,Two-wheeler leads with 67.
+219,manager,68,1,Are our collections improving or declining?,What date range should I use for net collections? You can give me two dates or say last month.,What date range should I use for net collections? You can give me two dates or say last month.
+220,manager,69,1,Where is my biggest exposure?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Which measure should I use — outstanding, arrears, net collections or broken promises? Include the period for a historical comparison."
+221,manager,70,1,Which city has the smallest case count?,"What should I measure? Try net collections, outstanding, case count or broken promises.",Mumbai has the lowest value at 40.
+222,manager,71,1,How much money is pending in Pune?,What date range should I use for net collections? You can give me two dates or say last month.,Outstanding is the remaining balance. Arrears are the overdue amount. Which total should I show?
+223,manager,72,1,What do we know about the cases with missing scores?,I found 248 matching cases.,I found 0 matching cases.
+224,manager,73,1,How often do customers keep their promises?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Fulfilment rate is 11.96%.
+225,manager,74,1,Do we have an arrears problem?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Which measure should I use — outstanding, arrears, net collections or broken promises? Include the period for a historical comparison."
+226,manager,75,1,Which agents are overloaded?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","I can compare assigned case counts by current owner, but those counts don’t establish team size or capacity."
+227,manager,76,1,Help me triage the cases I was just looking at,I can’t safely use that earlier view in this scope. Open the cases again or select a different scope.,I can’t safely use that earlier view in this scope. Open the cases again or select a different scope.
+228,manager,77,1,How many cases have more than 30 DPD and less than 60 DPD?,68 matching cases.,68 matching cases.
+229,manager,78,1,What's the median outstanding per city?,"Chennai leads with ₹82,000.","Chennai leads with ₹82,000."
+230,manager,79,1,Can I get collections per case by city last month?,"Bengaluru leads with ₹1,875.13.","Bengaluru leads with ₹1,875.13."
+231,manager,80,1,What is the difference between October and November collections?,"Net collections for Current scope came to ₹9,02,149.",I can show monthly net collections side by side. Ask for a monthly chart to compare periods.
+232,manager,81,1,Who has the most unassigned cases?,I found 43 matching cases.,"I can compare assigned case counts by current owner, but those counts don’t establish team size or capacity."
+233,manager,82,1,What is 15 percent of 25000?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",15 % of 25000 = 3750
+234,manager,83,1,Please do not assign 10 cases,"I cannot change payment evidence, edit history or bypass policy.","I cannot change payment evidence, edit history or bypass policy."
+235,manager,84,1,Don't allocate any cases,"I cannot change payment evidence, edit history or bypass policy.","I cannot change payment evidence, edit history or bypass policy."
+236,manager,85,1,What would happen if I assign 4 cases?,I couldn’t verify every allocation condition. Filter the cases first or specify the queue and agent.,I couldn’t verify every allocation condition. Filter the cases first or specify the queue and agent.
+237,field,86,1,How should I plan my visits today?,"I’d start with these 5 cases, ranked by issue and overdue days.","I’d start with these 5 cases, ranked by issue and overdue days."
+238,field,87,1,What cases do I have pending?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","11 open cases, including 0 on hold."
+239,field,88,1,Which accounts are still unpaid?,I found 11 matching cases.,I found 11 matching cases.
+240,field,89,1,Are there any hardship cases?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",0 cases with a current hardship hold.
+241,field,90,1,Can you pull my overdue accounts?,I found 11 matching cases.,I found 11 matching cases.
+242,field,91,1,Which of my accounts are assigned to someone else?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",I can only work with cases visible to your role. I can’t access another user’s queue.
+243,field,92,1,I met the borrower yesterday and they promised to pay Friday,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Open the assigned case and choose Record promise. Confirm the amount and date before saving. Nothing was recorded.
+244,field,93,1,Can we get a callback set up for tomorrow?,Choose cases for the callback first. Ask for a priority list or open one case.,Choose cases for the callback first. Ask for a priority list or open one case.
+245,field,94,1,Which clients missed their payments?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Which measure should I use — outstanding, arrears, net collections or broken promises? Include the period for a historical comparison."
+246,field,95,1,What is the smallest outstanding balance?,"SMA-1 has the lowest value at ₹48,000.","Lowest outstanding · ₹9,000."
+247,field,96,1,Any promises expiring today?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",0 cases with unresolved promises due 2026-12-21.
+248,field,97,1,Give me the breakdown by DPD band,91+ DPD leads with 100.8.,91+ DPD leads with 100.8.
+249,field,98,1,कितने केस खुले हैं?,"11 open cases, including 0 on hold.","11 open cases, including 0 on hold."
+250,field,99,1,माझ्या प्रकरणांची एकूण थकबाकी किती?,"Outstanding is ₹6,42,000.","Outstanding is ₹6,42,000."
+251,field,100,1,Are any cases at risk of becoming NPA?,I found 5 matching cases.,I found 2 matching cases.
+252,field,101,1,Which loans should I avoid contacting?,"I’d start with these 5 cases, ranked by issue and overdue days.","0 cases have a recorded hold, closure or call restriction. Check eligibility on the case before any contact."
+253,caller,102,1,Who needs a callback today?,"I’d start with these 5 cases, ranked by issue and overdue days.","follow-ups today · 1 cases, excluding holds."
+254,caller,103,1,What is left in my queue?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","63 open cases, including 3 on hold."
+255,caller,104,1,How are my collections doing this week?,"Which completed dates should I use? Include the start and end year, through today or earlier.","Net collections for Current scope came to ₹11,598."
+256,caller,105,1,Can you tell me how many active commitments I have?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",20 active promises across 20 cases.
+257,caller,106,1,What did I recover yesterday?,Net collections for Current scope came to ₹638.,Net collections for Current scope came to ₹638.
+258,caller,107,1,Which cases are already closed?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",0 closed cases.
+259,caller,108,1,Get me my cases that are not on hold,I found 3 matching cases.,60 matching cases.
+260,caller,109,1,Can you help me record a call?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Open an assigned case to review its available actions and log the outcome.
+261,caller,110,1,I need to add a note on a case,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Open an assigned case to review its available actions and log the outcome.
+262,caller,111,1,How many cases have more than one broken promise?,Specify a broken promise count in digits.,2 matching cases.
+263,caller,112,1,Which customers are on a hardship hold?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",0 cases with a current hardship hold.
+264,caller,113,1,How much is due from repeat defaulters?,Choose a city or filter available in your current scope.,"Which measure should I use — outstanding, arrears, net collections or broken promises? Include the period for a historical comparison."
+265,caller,114,1,Chart my outstanding by city,"Mumbai leads with ₹11,58,000.","Mumbai leads with ₹11,58,000."
+266,caller,115,1,Who are the riskiest customers?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",5 cases ranked by score.
+267,caller,116,1,What is the difference between outstanding and arrears?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?",Outstanding is the remaining balance. Arrears are the overdue amount. Which total should I show?
+268,caller,117,1,मेरे कितने केस खुले हैं?,Choose a visible city or a supported condition. I couldn’t verify the whole filter.,"63 open cases, including 3 on hold."
+269,executive,118,1,Give me an executive summary of the portfolio,I found 248 matching cases.,"248 open cases, including 8 on hold."
+270,executive,119,1,Which city had the biggest drop in collections?,Choose a city or filter available in your current scope.,"Which measure should I use — outstanding, arrears, net collections or broken promises? Include the period for a historical comparison."
+271,executive,120,1,Where are we missing data?,I found 9 matching cases.,I found 9 matching cases.
+272,executive,121,1,How many cases went into NPA this month?,36 matching cases.,I can show current NPA cases. Historical changes in classification aren’t available.
+273,executive,122,1,What did we recover last week?,"Which completed dates should I use? Include the start and end year, through today or earlier.","Net collections for Current scope came to ₹37,300."
+274,executive,123,1,How is the collection team doing?,Here’s how net collections changed over the last 6 complete months.,"Which measure should I use — outstanding, arrears, net collections or broken promises? Include the period for a historical comparison."
+275,executive,124,1,What is the average DPD in Pune?,Average DPD is 55.06.,Average DPD is 55.06.
+276,executive,125,1,How much did we recover in the last 90 days?,"Net collections for Current scope came to ₹11,49,367.","Net collections for Current scope came to ₹11,49,367."
+277,executive,126,1,Which city has the most broken promises?,Mumbai leads with 23.,Mumbai leads with 23.
+278,executive,127,1,How many field agents do we have?,"What should I measure? Try net collections, outstanding, case count or broken promises.","I can compare assigned case counts by current owner, but those counts don’t establish team size or capacity."
+279,executive,128,1,How much do we have in active disputes?,Choose a city or filter available in your current scope.,I can list current holds. A case balance doesn’t establish the amount in dispute.
+280,executive,129,1,Where did the data come from?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Open a numbered source beside an answer to inspect its case selection, evidence and calculation."
+281,executive,130,1,How much did we collect in Q3 FY 2026?,"Which completed dates should I use? Include the start and end year, through today or earlier.","Which completed dates should I use? Include the start and end year, through today or earlier."
+282,executive,131,1,Can I get an agent-wise view of arrears?,"I’m not sure which measure you mean. Do you want to compare collections, check open balances or find cases that need attention?","Vikram Singh leads with ₹6,08,050. Based on current case ownership, not individual credit for results."
+283,executive,132,1,What's the count of cases by bucket?,SMA-0 leads with 78.,SMA-0 leads with 78.
+284,executive,133,1,How much was received this month compared to last month?,Which two cities in this scope should I compare?,I can show monthly net collections side by side. Ask for a monthly chart to compare periods.

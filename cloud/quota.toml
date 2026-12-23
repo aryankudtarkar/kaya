@@ -1,0 +1,30 @@
+name = "kaya-ai-quota"
+main = "quota.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = false
+[[durable_objects.bindings]]
+name = "KAYA_QUOTA"
+class_name = "KayaQuota"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["KayaQuota"]
+
+[observability.logs]
+enabled = true
+invocation_logs = false
+head_sampling_rate = 1
+
+[[d1_databases]]
+binding = "USAGE"
+database_name = "kaya-ai-usage"
+database_id = "1d0cce56-820f-4647-8fff-06d96effbde9"
+
+[vars]
+GPT_RPM = "6"
+QWEN_RPM = "6"
+TPM = "8000"
+DAILY_REQUESTS = "100"
+DAILY_TOKENS = "100000"
+
+[triggers]
+crons = ["17 2 * * *"]
